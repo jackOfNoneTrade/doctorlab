@@ -1,0 +1,6 @@
+{
+  "name": "Kho Ôn Tập Đề Thi",
+  "description": "Ứng dụng ôn tập trắc nghiệm offline với kho đề LocalStorage, hỗ trợ câu nhiều đáp án, chế độ ôn tập/thi thử và nạp đề JSON từ Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
