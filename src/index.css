@@ -1,16 +1,24 @@
 @import "tailwindcss";
+@import "./styles/vanphong-tokens.css";
+@import "./styles/pixel-chrome.css";
 
 @theme {
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-pixel: "Pixelify Sans", "IBM Plex Mono", ui-monospace, monospace;
 }
 
 @layer base {
   html {
-    font-family: var(--font-sans);
-    color: #0f172a;
-    background-color: #f8fafc;
+    font-family: var(--vpm-font-sans);
+    color: var(--text-primary);
+    background-color: var(--surface-bg);
     scroll-behavior: smooth;
+  }
+
+  ::selection {
+    background-color: var(--selection-bg);
+    color: var(--text-primary);
   }
 
   button:not(:disabled),
@@ -21,10 +29,23 @@
   button:focus-visible,
   input:focus-visible,
   textarea:focus-visible,
+  select:focus-visible,
   a:focus-visible {
-    outline: 2px solid #2563eb;
+    outline: 2px solid var(--accent-primary);
     outline-offset: 2px;
   }
+}
+
+.font-heading {
+  font-family: var(--vpm-font-heading);
+}
+
+.font-display {
+  font-family: var(--vpm-font-display);
+}
+
+.font-pixel-btn {
+  font-family: var(--vpm-font-button);
 }
 
 .tabular-nums {

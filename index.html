@@ -1,28 +1,36 @@
 <!doctype html>
-<html lang="vi">
+<html lang="vi" data-palette="muted-office" data-day-mode="day" data-font-style="studio">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kho Ôn Tập Đề Thi</title>
+    <title>PHDLAB — VanPhong Study &amp; Exam Studio</title>
     <meta
       name="description"
-      content="Ứng dụng ôn tập trắc nghiệm offline với kho đề LocalStorage, hỗ trợ câu nhiều đáp án, chế độ ôn tập/thi thử và nạp đề JSON từ Gemini."
+      content="PHDLAB — Không gian ôn tập & luyện thi trắc nghiệm đa môn offline theo giao diện VanPhong: quản lý chủ đề, nạp hàng loạt JSON, sửa tag, tô màu code và sổ câu sai."
     />
-    <meta property="og:title" content="Kho Ôn Tập Đề Thi" />
-    <meta
-      property="og:description"
-      content="Ứng dụng ôn tập trắc nghiệm offline với kho đề LocalStorage, hỗ trợ câu nhiều đáp án, chế độ ôn tập/thi thử và nạp đề JSON từ Gemini."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Pixelify+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (function () {
+        try {
+          var root = document.documentElement;
+          var p = localStorage.getItem('vanphong_palette_v1');
+          var d = localStorage.getItem('vanphong_day_mode_v1');
+          var f = localStorage.getItem('vanphong_font_style_v1');
+          if (p) root.setAttribute('data-palette', p);
+          if (d === 'day' || d === 'night') root.setAttribute('data-day-mode', d);
+          if (f === 'studio' || f === 'clean-sans' || f === 'pixel-retro') {
+            root.setAttribute('data-font-style', f);
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+  <body class="os-desktop-wallpaper antialiased">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

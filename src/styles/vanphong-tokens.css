@@ -1,0 +1,808 @@
+/* ==========================================================================
+   VanPhong Theme Suite — 6 Authentic Obsidian / VanPhongMastery Palettes
+   Day & Night pairs, WCAG 2.1 AA/AAA verified, 13 muted callouts, 8 code tokens
+   ========================================================================== */
+
+:root {
+  /* Typography Stacks (Vietnamese-safe diacritics) */
+  --vpm-font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --vpm-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --vpm-font-pixel: "Pixelify Sans", "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Default Font Roles = Studio (Chuẩn Obsidian VanPhong) */
+  --vpm-font-display: var(--vpm-font-sans);
+  --vpm-font-heading: var(--vpm-font-sans);
+  --vpm-font-button: var(--vpm-font-pixel);
+
+  /* Chrome geometry defaults (2px retro OS) */
+  --chrome-card-border-w: 2px;
+  --chrome-window-border-w: 4px;
+
+  /* ========================================================================
+     1. DEFAULT PALETTE: VanPhong - Muted Office (Day)
+     ======================================================================== */
+  --surface-bg: #DCEBF2;
+  --surface-panel: #FAF8F4;
+  --surface-panel-alt: #F1EFEA;
+  --surface-card: #FFFFFF;
+  --surface-code: #F1EFEA;
+  --surface-hover: #E7F3DE;
+  --surface-backdrop: rgb(29 39 77 / 0.52);
+  --wallpaper-dot: rgb(44 59 110 / 0.22);
+
+  --text-primary: #1D274D;
+  --text-secondary: #313E6B;
+  --text-muted: #465178;
+  --text-faint: #525D82;
+  --text-inverse: #FAF8F4;
+  --text-accent: #245BB5;
+
+  --border-strong: #2C3B6E;
+  --border-subtle: #C4CEDE;
+  --bevel-light: rgb(255 255 255 / 0.85);
+  --bevel-dark: rgb(29 39 77 / 0.22);
+  --shadow-color: #2C3B6E;
+  --shadow-pixel-sm: 2px 2px 0 var(--shadow-color);
+  --shadow-pixel: 3px 3px 0 var(--shadow-color);
+  --shadow-pixel-lg: 5px 5px 0 var(--shadow-color);
+
+  --accent-primary: #245BB5;
+  --accent-primary-hover: #1C4891;
+  --accent-primary-fg: #FFFFFF;
+  --accent-cta: #245BB5;
+  --accent-cta-hover: #1C4891;
+  --accent-cta-fg: #FFFFFF;
+  --accent-secondary: #D6E5F5;
+  --accent-secondary-fg: #1D274D;
+  --accent-lime: #B8DBA0;
+  --accent-lime-fg: #1D274D;
+  --accent-amethyst: #5D4696;
+  --accent-amethyst-fg: #FFFFFF;
+  --accent-amber: #C69236;
+  --accent-amber-fg: #1D274D;
+  --accent-danger: #B8293D;
+  --accent-danger-fg: #FFFFFF;
+  --accent-success: #2A6E44;
+  --accent-success-fg: #FFFFFF;
+  --accent-info: #246696;
+
+  --statusbar-bg: #222E4A;
+  --statusbar-fg: #FAF8F4;
+  --statusbar-accent: #C9E8B5;
+  --statusbar-border: #2C3B6E;
+
+  --mark-bg: #F6E8A8;
+  --mark-fg: #1D274D;
+  --selection-bg: rgb(36 91 181 / 0.22);
+
+  /* Code Syntax Palette (8 WCAG AA tokens) */
+  --code-comment: #596485;
+  --code-keyword: #5D4696;
+  --code-string: #1D6660;
+  --code-number: #8A5216;
+  --code-function: #245BB5;
+  --code-operator: #9E3245;
+  --code-property: #246696;
+  --code-punctuation: #313E6B;
+
+  /* 13 Muted Callouts (Light defaults) */
+  --callout-note-border: #245BB5;
+  --callout-note-bg: #EEF5FA;
+  --callout-abstract-border: #266D7A;
+  --callout-abstract-bg: #EDF5F6;
+  --callout-info-border: #2B628A;
+  --callout-info-bg: #EEF4F8;
+  --callout-todo-border: #3A5694;
+  --callout-todo-bg: #EFF2F8;
+  --callout-tip-border: #1F6E65;
+  --callout-tip-bg: #EDF5F3;
+  --callout-success-border: #2A6E44;
+  --callout-success-bg: #EEF5F0;
+  --callout-question-border: #8C6818;
+  --callout-question-bg: #F7F4E9;
+  --callout-warning-border: #995B19;
+  --callout-warning-bg: #F8F2EA;
+  --callout-failure-border: #A63333;
+  --callout-failure-bg: #F8EEEE;
+  --callout-danger-border: #A8293F;
+  --callout-danger-bg: #F8EEF0;
+  --callout-bug-border: #942B42;
+  --callout-bug-bg: #F7EEF0;
+  --callout-example-border: #5C438A;
+  --callout-example-bg: #F2EFF7;
+  --callout-quote-border: #4B5563;
+  --callout-quote-bg: #F2F3F5;
+}
+
+/* ==========================================================================
+   FONT ROLE PRESETS (ported from vanphong-font-custom.css)
+   ========================================================================== */
+[data-font-style="studio"] {
+  --vpm-font-display: var(--vpm-font-sans);
+  --vpm-font-heading: var(--vpm-font-sans);
+  --vpm-font-button: var(--vpm-font-pixel);
+}
+
+[data-font-style="clean-sans"] {
+  --vpm-font-display: var(--vpm-font-sans);
+  --vpm-font-heading: var(--vpm-font-sans);
+  --vpm-font-button: var(--vpm-font-sans);
+}
+
+[data-font-style="pixel-retro"] {
+  --vpm-font-display: var(--vpm-font-pixel);
+  --vpm-font-heading: var(--vpm-font-pixel);
+  --vpm-font-button: var(--vpm-font-pixel);
+}
+
+/* ==========================================================================
+   SHARED DARK CALLOUTS (Muted WCAG AA base for all Night palettes)
+   ========================================================================== */
+[data-day-mode="night"] {
+  color-scheme: dark;
+  --callout-note-border: #7AA2F7;
+  --callout-note-bg: #1D273B;
+  --callout-abstract-border: #75BFC9;
+  --callout-abstract-bg: #19292E;
+  --callout-info-border: #7DB8DE;
+  --callout-info-bg: #1A2833;
+  --callout-todo-border: #96A5E3;
+  --callout-todo-bg: #1F2436;
+  --callout-tip-border: #7EC4B8;
+  --callout-tip-bg: #1A2B29;
+  --callout-success-border: #8EC99A;
+  --callout-success-bg: #1B2B21;
+  --callout-question-border: #DEC478;
+  --callout-question-bg: #2E281A;
+  --callout-warning-border: #E0B06E;
+  --callout-warning-bg: #30241A;
+  --callout-failure-border: #E08E8E;
+  --callout-failure-bg: #301E20;
+  --callout-danger-border: #E38E9E;
+  --callout-danger-bg: #301D23;
+  --callout-bug-border: #DE8A9A;
+  --callout-bug-bg: #2F1C22;
+  --callout-example-border: #BAA8E3;
+  --callout-example-bg: #262133;
+  --callout-quote-border: #A0A8B8;
+  --callout-quote-bg: #232730;
+}
+
+/* ==========================================================================
+   1. VANPHONG - MUTED OFFICE (Night)
+   ========================================================================== */
+[data-palette="muted-office"][data-day-mode="night"],
+:root:not([data-palette])[data-day-mode="night"] {
+  --surface-bg: #171926;
+  --surface-panel: #1E2030;
+  --surface-panel-alt: #26293D;
+  --surface-card: #23263A;
+  --surface-code: #161824;
+  --surface-hover: #2C314A;
+  --surface-backdrop: rgb(10 12 16 / 0.76);
+  --wallpaper-dot: rgb(109 120 168 / 0.26);
+
+  --text-primary: #E7E9F5;
+  --text-secondary: #C5CAE0;
+  --text-muted: #9FA6C4;
+  --text-faint: #8A92B2;
+  --text-inverse: #171926;
+  --text-accent: #7AA2F7;
+
+  --border-strong: #6D78A8;
+  --border-subtle: #363B54;
+  --bevel-light: rgb(231 233 245 / 0.14);
+  --bevel-dark: rgb(10 12 16 / 0.65);
+  --shadow-color: #0C0E16;
+  --shadow-pixel-sm: 2px 2px 0 var(--shadow-color);
+  --shadow-pixel: 3px 3px 0 var(--shadow-color);
+  --shadow-pixel-lg: 5px 5px 0 var(--shadow-color);
+
+  --accent-primary: #7AA2F7;
+  --accent-primary-hover: #A4C0FA;
+  --accent-primary-fg: #171926;
+  --accent-cta: #4A6BC0;
+  --accent-cta-hover: #3A57A3;
+  --accent-cta-fg: #FFFFFF;
+  --accent-secondary: #B5DCA0;
+  --accent-secondary-fg: #171926;
+  --accent-lime: #B5DCA0;
+  --accent-lime-fg: #171926;
+  --accent-amethyst: #B4A2E8;
+  --accent-amethyst-fg: #171926;
+  --accent-amber: #DEC278;
+  --accent-amber-fg: #171926;
+  --accent-danger: #C73E52;
+  --accent-danger-fg: #FFFFFF;
+  --accent-success: #8EC99A;
+  --accent-success-fg: #171926;
+  --accent-info: #7DB8DE;
+
+  --statusbar-bg: #141621;
+  --statusbar-fg: #E7E9F5;
+  --statusbar-accent: #B5DCA0;
+  --statusbar-border: #6D78A8;
+
+  --mark-bg: #5C4A1E;
+  --mark-fg: #F5E7B2;
+  --selection-bg: rgb(122 162 247 / 0.28);
+
+  --code-comment: #929AB8;
+  --code-keyword: #B4A2E8;
+  --code-string: #B5DCA0;
+  --code-number: #DEC278;
+  --code-function: #7AA2F7;
+  --code-operator: #E39CA8;
+  --code-property: #7DC4B8;
+  --code-punctuation: #C5CAE0;
+}
+
+/* ==========================================================================
+   2. VANPHONG - WARM SAGE (Day & Night)
+   ========================================================================== */
+[data-palette="warm-sage"] {
+  --surface-bg: #EBE6DC;
+  --surface-panel: #F8F5EE;
+  --surface-panel-alt: #EFECE4;
+  --surface-card: #FDFBF7;
+  --surface-code: #EFECE4;
+  --surface-hover: #E5EFE0;
+  --surface-backdrop: rgb(35 42 39 / 0.52);
+  --wallpaper-dot: rgb(58 77 67 / 0.22);
+
+  --text-primary: #232A27;
+  --text-secondary: #39443F;
+  --text-muted: #4B5550;
+  --text-faint: #56605B;
+  --text-inverse: #F8F5EE;
+  --text-accent: #2D6A4F;
+
+  --border-strong: #3A4D43;
+  --border-subtle: #CCC6B8;
+  --bevel-light: rgb(255 255 255 / 0.85);
+  --bevel-dark: rgb(35 42 39 / 0.22);
+  --shadow-color: #3A4D43;
+
+  --accent-primary: #2D6A4F;
+  --accent-primary-hover: #22523D;
+  --accent-primary-fg: #FFFFFF;
+  --accent-cta: #2D6A4F;
+  --accent-cta-hover: #22523D;
+  --accent-cta-fg: #FFFFFF;
+  --accent-secondary: #DCE8D8;
+  --accent-secondary-fg: #232A27;
+  --accent-lime: #C5DFB3;
+  --accent-lime-fg: #232A27;
+  --accent-amethyst: #60497E;
+  --accent-amethyst-fg: #FFFFFF;
+  --accent-amber: #BA8834;
+  --accent-amber-fg: #232A27;
+  --accent-danger: #B3303B;
+  --accent-danger-fg: #FFFFFF;
+  --accent-success: #2D6A4F;
+  --accent-success-fg: #FFFFFF;
+  --accent-info: #2C6573;
+
+  --statusbar-bg: #26332D;
+  --statusbar-fg: #F8F5EE;
+  --statusbar-accent: #C5DFB3;
+  --statusbar-border: #3A4D43;
+
+  --mark-bg: #F3E3A1;
+  --mark-fg: #232A27;
+  --selection-bg: rgb(45 106 79 / 0.22);
+
+  --callout-note-border: #2D6A4F;
+  --callout-note-bg: #EDF4EE;
+  --callout-tip-border: #25665E;
+  --callout-tip-bg: #ECF4F1;
+
+  --code-comment: #5E6862;
+  --code-keyword: #60497E;
+  --code-string: #2D6A4F;
+  --code-number: #8A561A;
+  --code-function: #305B7E;
+  --code-operator: #993640;
+  --code-property: #25665E;
+  --code-punctuation: #39443F;
+}
+
+[data-palette="warm-sage"][data-day-mode="night"] {
+  --surface-bg: #171B19;
+  --surface-panel: #1E2421;
+  --surface-panel-alt: #262E2A;
+  --surface-card: #222A26;
+  --surface-code: #151917;
+  --surface-hover: #2A3530;
+  --surface-backdrop: rgb(10 12 16 / 0.76);
+  --wallpaper-dot: rgb(99 130 112 / 0.26);
+
+  --text-primary: #E7ECE8;
+  --text-secondary: #C4CFC8;
+  --text-muted: #9EABA3;
+  --text-faint: #88968E;
+  --text-inverse: #171B19;
+  --text-accent: #7EC49E;
+
+  --border-strong: #638270;
+  --border-subtle: #344039;
+  --bevel-light: rgb(231 236 232 / 0.14);
+  --bevel-dark: rgb(10 12 16 / 0.65);
+  --shadow-color: #0C0F0D;
+
+  --accent-primary: #7EC49E;
+  --accent-primary-hover: #A4D9BC;
+  --accent-primary-fg: #171B19;
+  --accent-cta: #357255;
+  --accent-cta-hover: #295C44;
+  --accent-cta-fg: #FFFFFF;
+  --accent-secondary: #C5DFB3;
+  --accent-secondary-fg: #171B19;
+  --accent-lime: #C5DFB3;
+  --accent-lime-fg: #171B19;
+  --accent-amethyst: #BCA8D9;
+  --accent-amethyst-fg: #171B19;
+  --accent-amber: #D9BE77;
+  --accent-amber-fg: #171B19;
+  --accent-danger: #C44552;
+  --accent-danger-fg: #FFFFFF;
+  --accent-success: #8EC99A;
+  --accent-success-fg: #171B19;
+  --accent-info: #7EB8C9;
+
+  --statusbar-bg: #141816;
+  --statusbar-fg: #E7ECE8;
+  --statusbar-accent: #C5DFB3;
+  --statusbar-border: #638270;
+
+  --mark-bg: #574921;
+  --mark-fg: #F2E5B3;
+  --selection-bg: rgb(126 196 158 / 0.28);
+
+  --callout-note-border: #7EC49E;
+  --callout-note-bg: #1C2E26;
+  --callout-tip-border: #7CC4B8;
+  --callout-tip-bg: #1A2C2A;
+
+  --code-comment: #93A198;
+  --code-keyword: #BCA8D9;
+  --code-string: #C5DFB3;
+  --code-number: #D9BE77;
+  --code-function: #7EC49E;
+  --code-operator: #E09CA4;
+  --code-property: #7EB8C9;
+  --code-punctuation: #C4CFC8;
+}
+
+/* ==========================================================================
+   3. VANPHONG - NORDIC MIST (Day & Night)
+   ========================================================================== */
+[data-palette="nordic-mist"] {
+  --surface-bg: #E3E9EF;
+  --surface-panel: #F7F9FB;
+  --surface-panel-alt: #EDF1F5;
+  --surface-card: #FFFFFF;
+  --surface-code: #EDF1F5;
+  --surface-hover: #E1EDF4;
+  --surface-backdrop: rgb(29 41 57 / 0.52);
+  --wallpaper-dot: rgb(52 71 94 / 0.22);
+
+  --text-primary: #1D2939;
+  --text-secondary: #334257;
+  --text-muted: #46566A;
+  --text-faint: #516175;
+  --text-inverse: #F7F9FB;
+  --text-accent: #265C8A;
+
+  --border-strong: #34475E;
+  --border-subtle: #C4D0DC;
+  --bevel-light: rgb(255 255 255 / 0.85);
+  --bevel-dark: rgb(29 41 57 / 0.22);
+  --shadow-color: #34475E;
+
+  --accent-primary: #265C8A;
+  --accent-primary-hover: #1C476B;
+  --accent-primary-fg: #FFFFFF;
+  --accent-cta: #265C8A;
+  --accent-cta-hover: #1C476B;
+  --accent-cta-fg: #FFFFFF;
+  --accent-secondary: #D5E4F0;
+  --accent-secondary-fg: #1D2939;
+  --accent-lime: #B8DBC6;
+  --accent-lime-fg: #1D2939;
+  --accent-amethyst: #584A8C;
+  --accent-amethyst-fg: #FFFFFF;
+  --accent-amber: #BD8B32;
+  --accent-amber-fg: #1D2939;
+  --accent-danger: #B32B40;
+  --accent-danger-fg: #FFFFFF;
+  --accent-success: #246B4C;
+  --accent-success-fg: #FFFFFF;
+  --accent-info: #265C8A;
+
+  --statusbar-bg: #233040;
+  --statusbar-fg: #F7F9FB;
+  --statusbar-accent: #B8DBC6;
+  --statusbar-border: #34475E;
+
+  --mark-bg: #F3E5A8;
+  --mark-fg: #1D2939;
+  --selection-bg: rgb(38 92 138 / 0.22);
+
+  --callout-note-border: #265C8A;
+  --callout-note-bg: #ECF3F8;
+
+  --code-comment: #556578;
+  --code-keyword: #584A8C;
+  --code-string: #1D6666;
+  --code-number: #8A5418;
+  --code-function: #265C8A;
+  --code-operator: #9E3346;
+  --code-property: #236285;
+  --code-punctuation: #334257;
+}
+
+[data-palette="nordic-mist"][data-day-mode="night"] {
+  --surface-bg: #181E27;
+  --surface-panel: #1F2733;
+  --surface-panel-alt: #273140;
+  --surface-card: #232C3A;
+  --surface-code: #161C24;
+  --surface-hover: #2B3747;
+  --surface-backdrop: rgb(10 12 16 / 0.76);
+  --wallpaper-dot: rgb(100 122 148 / 0.26);
+
+  --text-primary: #E6ECF2;
+  --text-secondary: #C3CED9;
+  --text-muted: #9BA9BA;
+  --text-faint: #8695A8;
+  --text-inverse: #181E27;
+  --text-accent: #7DB4DE;
+
+  --border-strong: #647A94;
+  --border-subtle: #354254;
+  --bevel-light: rgb(230 236 242 / 0.14);
+  --bevel-dark: rgb(10 12 16 / 0.65);
+  --shadow-color: #0D1117;
+
+  --accent-primary: #7DB4DE;
+  --accent-primary-hover: #A4CEEC;
+  --accent-primary-fg: #181E27;
+  --accent-cta: #346B99;
+  --accent-cta-hover: #28567D;
+  --accent-cta-fg: #FFFFFF;
+  --accent-secondary: #A8D5BA;
+  --accent-secondary-fg: #181E27;
+  --accent-lime: #A8D5BA;
+  --accent-lime-fg: #181E27;
+  --accent-amethyst: #B4A6DE;
+  --accent-amethyst-fg: #181E27;
+  --accent-amber: #DEC27C;
+  --accent-amber-fg: #181E27;
+  --accent-danger: #C74055;
+  --accent-danger-fg: #FFFFFF;
+  --accent-success: #8EC9A4;
+  --accent-success-fg: #181E27;
+  --accent-info: #7DB4DE;
+
+  --statusbar-bg: #141921;
+  --statusbar-fg: #E6ECF2;
+  --statusbar-accent: #A8D5BA;
+  --statusbar-border: #647A94;
+
+  --mark-bg: #564924;
+  --mark-fg: #F4E6B5;
+  --selection-bg: rgb(125 180 222 / 0.28);
+
+  --callout-note-border: #7DB4DE;
+  --callout-note-bg: #1F2D3D;
+
+  --code-comment: #8E9EB0;
+  --code-keyword: #B4A6DE;
+  --code-string: #A8D5BA;
+  --code-number: #DEC27C;
+  --code-function: #7DB4DE;
+  --code-operator: #E09CA8;
+  --code-property: #7AC4C0;
+  --code-punctuation: #C3CED9;
+}
+
+/* ==========================================================================
+   4. VANPHONG - DUSTY AMETHYST (Day & Night)
+   ========================================================================== */
+[data-palette="dusty-amethyst"] {
+  --surface-bg: #EAE6F2;
+  --surface-panel: #FAF8FC;
+  --surface-panel-alt: #F1EEF6;
+  --surface-card: #FFFFFF;
+  --surface-code: #F1EEF6;
+  --surface-hover: #EBE5F7;
+  --surface-backdrop: rgb(36 30 56 / 0.52);
+  --wallpaper-dot: rgb(67 54 102 / 0.22);
+
+  --text-primary: #241E38;
+  --text-secondary: #3B3357;
+  --text-muted: #50476E;
+  --text-faint: #5B527A;
+  --text-inverse: #FAF8FC;
+  --text-accent: #5E469C;
+
+  --border-strong: #433666;
+  --border-subtle: #CCC4DC;
+  --bevel-light: rgb(255 255 255 / 0.85);
+  --bevel-dark: rgb(36 30 56 / 0.22);
+  --shadow-color: #433666;
+
+  --accent-primary: #5E469C;
+  --accent-primary-hover: #4A367D;
+  --accent-primary-fg: #FFFFFF;
+  --accent-cta: #5E469C;
+  --accent-cta-hover: #4A367D;
+  --accent-cta-fg: #FFFFFF;
+  --accent-secondary: #E2DAF2;
+  --accent-secondary-fg: #241E38;
+  --accent-lime: #CBE3B8;
+  --accent-lime-fg: #241E38;
+  --accent-amethyst: #5E469C;
+  --accent-amethyst-fg: #FFFFFF;
+  --accent-amber: #BD8930;
+  --accent-amber-fg: #241E38;
+  --accent-danger: #B02A49;
+  --accent-danger-fg: #FFFFFF;
+  --accent-success: #2B6B46;
+  --accent-success-fg: #FFFFFF;
+  --accent-info: #2C5E8F;
+
+  --statusbar-bg: #27203C;
+  --statusbar-fg: #FAF8FC;
+  --statusbar-accent: #CBE3B8;
+  --statusbar-border: #433666;
+
+  --mark-bg: #F4E5A6;
+  --mark-fg: #241E38;
+  --selection-bg: rgb(94 70 156 / 0.22);
+
+  --callout-note-border: #5E469C;
+  --callout-note-bg: #F2EFF9;
+  --callout-example-border: #5E469C;
+  --callout-example-bg: #F2EFF9;
+
+  --code-comment: #61587D;
+  --code-keyword: #5E469C;
+  --code-string: #1F6660;
+  --code-number: #8A5218;
+  --code-function: #2C5E8F;
+  --code-operator: #9E314B;
+  --code-property: #2A6685;
+  --code-punctuation: #3B3357;
+}
+
+[data-palette="dusty-amethyst"][data-day-mode="night"] {
+  --surface-bg: #171524;
+  --surface-panel: #1E1B2E;
+  --surface-panel-alt: #27233B;
+  --surface-card: #231F36;
+  --surface-code: #161321;
+  --surface-hover: #2F2A47;
+  --surface-backdrop: rgb(10 12 16 / 0.76);
+  --wallpaper-dot: rgb(125 108 168 / 0.26);
+
+  --text-primary: #EBE8F5;
+  --text-secondary: #CCC6E0;
+  --text-muted: #A59DBF;
+  --text-faint: #8F87AB;
+  --text-inverse: #171524;
+  --text-accent: #B69EE8;
+
+  --border-strong: #7D6CA8;
+  --border-subtle: #3A3454;
+  --bevel-light: rgb(235 232 245 / 0.14);
+  --bevel-dark: rgb(10 12 16 / 0.65);
+  --shadow-color: #0D0B16;
+
+  --accent-primary: #B69EE8;
+  --accent-primary-hover: #D0C0F2;
+  --accent-primary-fg: #171524;
+  --accent-cta: #654EA3;
+  --accent-cta-hover: #523D8A;
+  --accent-cta-fg: #FFFFFF;
+  --accent-secondary: #BFE0A8;
+  --accent-secondary-fg: #171524;
+  --accent-lime: #BFE0A8;
+  --accent-lime-fg: #171524;
+  --accent-amethyst: #B69EE8;
+  --accent-amethyst-fg: #171524;
+  --accent-amber: #DEC076;
+  --accent-amber-fg: #171524;
+  --accent-danger: #C9405B;
+  --accent-danger-fg: #FFFFFF;
+  --accent-success: #8EC99A;
+  --accent-success-fg: #171524;
+  --accent-info: #80B5E0;
+
+  --statusbar-bg: #13111E;
+  --statusbar-fg: #EBE8F5;
+  --statusbar-accent: #BFE0A8;
+  --statusbar-border: #7D6CA8;
+
+  --mark-bg: #5A4824;
+  --mark-fg: #F5E6B3;
+  --selection-bg: rgb(182 158 232 / 0.28);
+
+  --callout-note-border: #B69EE8;
+  --callout-note-bg: #282240;
+  --callout-example-border: #B69EE8;
+  --callout-example-bg: #282240;
+
+  --code-comment: #9890B3;
+  --code-keyword: #B69EE8;
+  --code-string: #BFE0A8;
+  --code-number: #DEC076;
+  --code-function: #88B4E8;
+  --code-operator: #E39CB0;
+  --code-property: #7DC4BA;
+  --code-punctuation: #CCC6E0;
+}
+
+/* ==========================================================================
+   5. VANPHONG - WIN98 STUDIO (Day & Night)
+   ========================================================================== */
+[data-palette="win98-studio"],
+[data-palette="win98-studio-soft"] {
+  --surface-bg: #E4E2DC;
+  --surface-panel: #FAF9F6;
+  --surface-panel-alt: #EFEDE8;
+  --surface-card: #FFFFFF;
+  --surface-code: #EFEDE8;
+  --surface-hover: #E2EAE3;
+  --surface-backdrop: rgb(31 36 48 / 0.52);
+  --wallpaper-dot: rgb(58 65 82 / 0.22);
+
+  --text-primary: #1F2430;
+  --text-secondary: #363D4E;
+  --text-muted: #4A5161;
+  --text-faint: #565E70;
+  --text-inverse: #FAF9F6;
+  --text-accent: #2B548F;
+
+  --border-strong: #3A4152;
+  --border-subtle: #C4C1B8;
+  --bevel-light: rgb(255 255 255 / 0.85);
+  --bevel-dark: rgb(31 36 48 / 0.22);
+  --shadow-color: #3A4152;
+
+  --accent-primary: #2B548F;
+  --accent-primary-hover: #214273;
+  --accent-primary-fg: #FFFFFF;
+  --accent-cta: #2B548F;
+  --accent-cta-hover: #214273;
+  --accent-cta-fg: #FFFFFF;
+  --accent-secondary: #D4DCE8;
+  --accent-secondary-fg: #1F2430;
+  --accent-lime: #BFD8B8;
+  --accent-lime-fg: #1F2430;
+  --accent-amethyst: #5C438A;
+  --accent-amethyst-fg: #FFFFFF;
+  --accent-amber: #C9963B;
+  --accent-amber-fg: #1F2430;
+  --accent-danger: #B8293D;
+  --accent-danger-fg: #FFFFFF;
+  --accent-success: #2A6E44;
+  --accent-success-fg: #FFFFFF;
+  --accent-info: #2B628A;
+
+  --statusbar-bg: #2B3240;
+  --statusbar-fg: #FAF9F6;
+  --statusbar-accent: #CFE3C7;
+  --statusbar-border: #3A4152;
+
+  --mark-bg: #F4E6A4;
+  --mark-fg: #1F2430;
+  --selection-bg: rgb(43 84 143 / 0.22);
+
+  --callout-note-border: #2B548F;
+  --callout-note-bg: #EEF2F7;
+
+  --code-comment: #5B6270;
+  --code-keyword: #5C438A;
+  --code-string: #1F645E;
+  --code-number: #8A5216;
+  --code-function: #2B548F;
+  --code-operator: #9E3245;
+  --code-property: #2B628A;
+  --code-punctuation: #363D4E;
+}
+
+[data-palette="win98-studio"][data-day-mode="night"],
+[data-palette="win98-studio-soft"][data-day-mode="night"] {
+  --surface-bg: #181A1F;
+  --surface-panel: #20232A;
+  --surface-panel-alt: #282C35;
+  --surface-card: #242831;
+  --surface-code: #16181D;
+  --surface-hover: #2E3440;
+  --surface-backdrop: rgb(10 12 16 / 0.76);
+  --wallpaper-dot: rgb(109 119 142 / 0.26);
+
+  --text-primary: #E8EAEF;
+  --text-secondary: #C6CBD6;
+  --text-muted: #A0A6B4;
+  --text-faint: #8890A0;
+  --text-inverse: #181A1F;
+  --text-accent: #7DA6E0;
+
+  --border-strong: #6D778E;
+  --border-subtle: #383D4A;
+  --bevel-light: rgb(232 234 239 / 0.14);
+  --bevel-dark: rgb(10 12 16 / 0.65);
+  --shadow-color: #0D0F13;
+
+  --accent-primary: #7DA6E0;
+  --accent-primary-hover: #A2C2F0;
+  --accent-primary-fg: #181A1F;
+  --accent-cta: #3A64A3;
+  --accent-cta-hover: #2E5287;
+  --accent-cta-fg: #FFFFFF;
+  --accent-secondary: #B7D4A8;
+  --accent-secondary-fg: #181A1F;
+  --accent-lime: #B7D4A8;
+  --accent-lime-fg: #181A1F;
+  --accent-amethyst: #BAA8E3;
+  --accent-amethyst-fg: #181A1F;
+  --accent-amber: #D4B26A;
+  --accent-amber-fg: #181A1F;
+  --accent-danger: #C73E52;
+  --accent-danger-fg: #FFFFFF;
+  --accent-success: #8EC99A;
+  --accent-success-fg: #181A1F;
+  --accent-info: #7DB8DE;
+
+  --statusbar-bg: #14161A;
+  --statusbar-fg: #E8EAEF;
+  --statusbar-accent: #B7D4A8;
+  --statusbar-border: #6D778E;
+
+  --mark-bg: #594A22;
+  --mark-fg: #F5E7B5;
+  --selection-bg: rgb(125 166 224 / 0.28);
+
+  --callout-note-border: #7DA6E0;
+  --callout-note-bg: #1D2533;
+
+  --code-comment: #949BA8;
+  --code-keyword: #BAA8E3;
+  --code-string: #B7D4A8;
+  --code-number: #E0C37E;
+  --code-function: #7DA6E0;
+  --code-operator: #E39CA8;
+  --code-property: #7EC4B8;
+  --code-punctuation: #C6CBD6;
+}
+
+/* ==========================================================================
+   6. VANPHONG - WIN98 STUDIO SOFT (Calm 1px Chrome & Soft-Ink Shadows)
+   ========================================================================== */
+[data-palette="win98-studio-soft"] {
+  --chrome-card-border-w: 1px;
+  --chrome-window-border-w: 2px;
+  --bevel-dark: rgb(31 36 48 / 0.14);
+  --shadow-pixel-sm: 2px 2px 0 rgb(31 36 48 / 0.16);
+  --shadow-pixel: 3px 3px 0 rgb(31 36 48 / 0.2);
+  --shadow-pixel-lg: 4px 4px 0 rgb(31 36 48 / 0.26);
+  --statusbar-bg: #E4E2DC;
+  --statusbar-fg: #242A38;
+  --statusbar-accent: #2B548F;
+  --statusbar-border: #C4C1B8;
+}
+
+[data-palette="win98-studio-soft"][data-day-mode="night"] {
+  --bevel-light: rgb(232 234 239 / 0.12);
+  --bevel-dark: rgb(10 12 16 / 0.6);
+  --shadow-pixel-sm: 2px 2px 0 rgb(10 12 16 / 0.62);
+  --shadow-pixel: 3px 3px 0 rgb(10 12 16 / 0.72);
+  --shadow-pixel-lg: 4px 4px 0 rgb(10 12 16 / 0.8);
+  --statusbar-bg: #181A1F;
+  --statusbar-fg: #C6CBD6;
+  --statusbar-accent: #B7D4A8;
+  --statusbar-border: #383D4A;
+}

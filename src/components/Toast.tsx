@@ -9,7 +9,13 @@ export function Toast({ message }: ToastProps) {
     <div
       role="status"
       aria-live="polite"
-      className="fixed bottom-5 right-5 z-50 max-w-sm px-4 py-3 rounded-lg bg-slate-900 text-white text-sm font-medium shadow-lg"
+      className="fixed bottom-12 right-5 z-50 max-w-sm px-4 py-2.5 border-2 font-medium text-sm"
+      style={{
+        backgroundColor: 'var(--statusbar-bg)',
+        color: 'var(--statusbar-fg)',
+        borderColor: 'var(--statusbar-accent)',
+        boxShadow: 'var(--shadow-pixel)',
+      }}
     >
       {message}
     </div>

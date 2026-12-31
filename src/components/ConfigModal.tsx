@@ -1,6 +1,13 @@
 import { useEffect, useState } from 'react';
-import { BookOpenCheck, Clock, Play, X } from 'lucide-react';
-import type { Deck, QuizMode } from '../types/quiz';
+import {
+  BookOpenCheck,
+  Clock,
+  Play,
+  Scale,
+  Timer,
+  X,
+} from 'lucide-react';
+import type { Deck, QuizMode, ScoringPolicy } from '../types/quiz';
 
 interface ConfigModalProps {
   deck: Deck | null;
@@ -8,15 +15,28 @@ interface ConfigModalProps {
   onStart: (options: {
     deck: Deck;
     mode: QuizMode;
+    scoringPolicy: ScoringPolicy;
     shuffleQ: boolean;
     shuffleA: boolean;
+    durationMinutes: number | null;
   }) => void;
 }
 
 export function ConfigModal({ deck, onClose, onStart }: ConfigModalProps) {
   const [mode, setMode] = useState<QuizMode>('study');
-  const [shuffleQ, setShuffleQ] = useState(true);
+  const [scoringPolicy, setScoringPolicy] = useState<ScoringPolicy>('strict');
+  const [shuffleQ, setShuffleQ] = useState(false);
   const [shuffleA, setShuffleA] = useState(false);
+  const [durationChoice, setDurationChoice] = useState<number>(50);
+
+  useEffect(() => {
+    if (!deck) return;
+    setDurationChoice(deck.durationMinutes ?? 50);
+    // Keep MI4090 mock exam order (Phần I 1–17, Phần II 18–25) unshuffled by default
+    setShuffleQ(!deck.examId);
+    setShuffleA(false);
+    setScoringPolicy('strict');
+  }, [deck]);
 
   useEffect(() => {
     if (!deck) return;
@@ -29,13 +49,27 @@ export function ConfigModal({ deck, onClose, onStart }: ConfigModalProps) {
 
   if (!deck) return null;
 
+  const part1Count = deck.questions.filter(
+    (q) => q.part === 1 || (q.part === undefined && q.type === 'single'),
+  ).length;
+  const part2Count = deck.questions.length - part1Count;
+
   const handleStart = () => {
-    onStart({ deck, mode, shuffleQ, shuffleA });
+    onStart({
+      deck,
+      mode,
+      scoringPolicy,
+      shuffleQ,
+      shuffleA,
+      durationMinutes:
+        mode === 'exam' && durationChoice > 0 ? durationChoice : null,
+    });
   };
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-[2px] flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4"
+      style={{ backgroundColor: 'var(--surface-backdrop)' }}
       role="dialog"
       aria-modal="true"
       aria-labelledby="config-modal-title"
@@ -43,148 +77,231 @@ export function ConfigModal({ deck, onClose, onStart }: ConfigModalProps) {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="bg-white border border-slate-200 rounded-xl w-full max-w-lg p-6 shadow-xl space-y-5">
-        <div className="flex items-start justify-between gap-4">
-          <div>
-            <h2
-              id="config-modal-title"
-              className="text-lg font-bold text-slate-900 leading-snug"
-            >
-              {deck.title}
-            </h2>
-            <p className="mt-1 text-sm text-slate-500 tabular-nums">
-              {deck.subject} · {deck.questions.length} câu hỏi
-            </p>
-          </div>
-
+      <div className="vp-window w-full max-w-xl max-h-[90vh] flex flex-col overflow-hidden">
+        {/* Titlebar */}
+        <div className="flex items-center justify-between gap-3 px-4 py-2.5 border-b-2 border-[var(--border-strong)] bg-[var(--statusbar-bg)] text-[var(--statusbar-fg)]">
+          <h2
+            id="config-modal-title"
+            className="font-pixel-btn text-sm sm:text-base font-bold truncate"
+          >
+            Cấu hình phiên làm bài
+          </h2>
           <button
             type="button"
             onClick={onClose}
             aria-label="Đóng hộp thoại cấu hình"
-            className="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors shrink-0"
+            className="w-7 h-7 flex items-center justify-center border border-[var(--statusbar-fg)]/40 hover:bg-[var(--accent-danger)] hover:text-white shrink-0"
           >
-            <X className="w-5 h-5" aria-hidden="true" />
+            <X className="w-4 h-4" aria-hidden="true" />
           </button>
         </div>
 
-        {/* Mode Selector */}
-        <div className="space-y-2.5">
-          <div className="text-sm font-semibold text-slate-800">
-            Chọn chế độ làm bài
+        <div className="p-5 overflow-y-auto vp-scrollbar space-y-5">
+          {/* Deck Meta */}
+          <div className="border-2 border-[var(--border-strong)] bg-[var(--surface-panel-alt)] p-3.5">
+            <div className="font-heading text-base font-bold text-[var(--text-primary)] leading-snug">
+              {deck.title}
+            </div>
+            <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-mono text-[var(--text-muted)] tabular-nums">
+              <span>{deck.questions.length} câu</span>
+              {part1Count > 0 && <span>· Phần I: {part1Count} câu (A–D)</span>}
+              {part2Count > 0 && <span>· Phần II: {part2Count} câu (A–F)</span>}
+            </div>
           </div>
-          <div className="grid grid-cols-2 gap-3">
-            <button
-              type="button"
-              onClick={() => setMode('study')}
-              aria-pressed={mode === 'study'}
-              className={`p-4 rounded-xl border-2 text-left transition-colors ${
-                mode === 'study'
-                  ? 'border-blue-600 bg-blue-50/70 text-slate-900'
-                  : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
-              }`}
-            >
-              <div className="flex items-center gap-2 font-bold text-sm">
-                <BookOpenCheck
-                  className={`w-4 h-4 shrink-0 ${
-                    mode === 'study' ? 'text-blue-600' : 'text-slate-400'
-                  }`}
-                  aria-hidden="true"
-                />
-                <span>Ôn tập</span>
-              </div>
-              <p className="mt-1 text-xs text-slate-600 leading-relaxed">
-                Kiểm tra đáp án và xem giải thích ngay từng câu.
-              </p>
-            </button>
 
-            <button
-              type="button"
-              onClick={() => setMode('exam')}
-              aria-pressed={mode === 'exam'}
-              className={`p-4 rounded-xl border-2 text-left transition-colors ${
-                mode === 'exam'
-                  ? 'border-blue-600 bg-blue-50/70 text-slate-900'
-                  : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
-              }`}
-            >
-              <div className="flex items-center gap-2 font-bold text-sm">
-                <Clock
-                  className={`w-4 h-4 shrink-0 ${
-                    mode === 'exam' ? 'text-blue-600' : 'text-slate-400'
-                  }`}
-                  aria-hidden="true"
-                />
-                <span>Thi thử</span>
-              </div>
-              <p className="mt-1 text-xs text-slate-600 leading-relaxed">
-                Làm hết đề mới nộp bài và chấm thang điểm 10.
-              </p>
-            </button>
+          {/* Mode Selector */}
+          <div className="space-y-2">
+            <div className="text-xs font-bold uppercase tracking-wide text-[var(--text-muted)]">
+              1. Chọn chế độ làm bài
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button
+                type="button"
+                onClick={() => setMode('study')}
+                aria-pressed={mode === 'study'}
+                className={`p-3.5 border-2 text-left ${
+                  mode === 'study'
+                    ? 'border-[var(--accent-cta)] bg-[var(--surface-hover)] pixel-bevel-sm'
+                    : 'border-[var(--border-strong)] bg-[var(--surface-card)] hover:bg-[var(--surface-panel-alt)]'
+                }`}
+              >
+                <div className="flex items-center gap-2 font-heading font-bold text-sm text-[var(--text-primary)]">
+                  <BookOpenCheck
+                    className="w-4 h-4 shrink-0 text-[var(--accent-primary)]"
+                    aria-hidden="true"
+                  />
+                  <span>Ôn tập (Study)</span>
+                </div>
+                <p className="mt-1 text-xs text-[var(--text-secondary)] leading-relaxed">
+                  Chấm ngay từng câu, mở Gợi ý L1–L2, luyện viết giải thích ngắn và đối chiếu đáp án mẫu.
+                </p>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setMode('exam')}
+                aria-pressed={mode === 'exam'}
+                className={`p-3.5 border-2 text-left ${
+                  mode === 'exam'
+                    ? 'border-[var(--accent-cta)] bg-[var(--surface-hover)] pixel-bevel-sm'
+                    : 'border-[var(--border-strong)] bg-[var(--surface-card)] hover:bg-[var(--surface-panel-alt)]'
+                }`}
+              >
+                <div className="flex items-center gap-2 font-heading font-bold text-sm text-[var(--text-primary)]">
+                  <Clock
+                    className="w-4 h-4 shrink-0 text-[var(--accent-primary)]"
+                    aria-hidden="true"
+                  />
+                  <span>Thi thử (Timed Exam)</span>
+                </div>
+                <p className="mt-1 text-xs text-[var(--text-secondary)] leading-relaxed">
+                  Ẩn gợi ý, đếm ngược thời gian phòng thi 202 D7, tự nộp khi hết giờ &amp; tính ĐCK điều hòa.
+                </p>
+              </button>
+            </div>
           </div>
-        </div>
 
-        {/* Shuffle Options */}
-        <div className="divide-y divide-slate-200 border-t border-b border-slate-200">
-          <label
-            htmlFor="toggle-shuffle-questions"
-            className="flex items-center justify-between gap-4 py-3.5 cursor-pointer"
-          >
-            <div>
-              <div className="text-sm font-semibold text-slate-900">
-                Xáo trộn thứ tự câu hỏi
+          {/* Timed Exam Duration Selector */}
+          {mode === 'exam' && (
+            <div className="space-y-2">
+              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[var(--text-muted)]">
+                <Timer className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Thời gian đếm ngược</span>
               </div>
-              <div className="text-xs text-slate-500 mt-0.5">
-                Thay đổi thứ tự xuất hiện của các câu mỗi lần làm bài
+              <div className="flex flex-wrap gap-2">
+                {[
+                  { label: '30 phút', value: 30 },
+                  { label: '50 phút (Chuẩn thi)', value: 50 },
+                  { label: '60 phút', value: 60 },
+                  { label: 'Không giới hạn', value: 0 },
+                ].map((opt) => (
+                  <button
+                    key={opt.value}
+                    type="button"
+                    onClick={() => setDurationChoice(opt.value)}
+                    aria-pressed={durationChoice === opt.value}
+                    className={`vp-btn h-8 px-3 text-xs ${
+                      durationChoice === opt.value
+                        ? 'vp-btn-lime'
+                        : 'vp-btn-secondary'
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
               </div>
             </div>
-            <input
-              id="toggle-shuffle-questions"
-              type="checkbox"
-              checked={shuffleQ}
-              onChange={(e) => setShuffleQ(e.target.checked)}
-              className="w-5 h-5 rounded border-slate-300 text-blue-600 accent-blue-600 shrink-0 cursor-pointer"
-            />
-          </label>
+          )}
 
-          <label
-            htmlFor="toggle-shuffle-options"
-            className="flex items-center justify-between gap-4 py-3.5 cursor-pointer"
-          >
-            <div>
-              <div className="text-sm font-semibold text-slate-900">
-                Xáo trộn thứ tự đáp án A, B, C, D
+          {/* Part II Multi-Select Scoring Policy */}
+          {part2Count > 0 && (
+            <div className="space-y-2">
+              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[var(--text-muted)]">
+                <Scale className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>2. Cơ chế chấm Phần II (Câu nhiều đáp án A–F)</span>
               </div>
-              <div className="text-xs text-slate-500 mt-0.5">
-                Nên tắt nếu bộ đề có nhiều đáp án kiểu &ldquo;Cả a, b, c&rdquo;
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <button
+                  type="button"
+                  onClick={() => setScoringPolicy('strict')}
+                  aria-pressed={scoringPolicy === 'strict'}
+                  className={`p-3 border-2 text-left ${
+                    scoringPolicy === 'strict'
+                      ? 'border-[var(--accent-cta)] bg-[var(--surface-hover)] pixel-bevel-sm'
+                      : 'border-[var(--border-strong)] bg-[var(--surface-card)]'
+                  }`}
+                >
+                  <div className="text-xs font-bold text-[var(--text-primary)]">
+                    Chấm nghiêm ngặt (Chuẩn thi)
+                  </div>
+                  <p className="mt-0.5 text-[11px] text-[var(--text-secondary)]">
+                    Đúng trọn 100% tập ý mới có điểm; thiếu hoặc dư 1 ý = 0đ.
+                  </p>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setScoringPolicy('partial')}
+                  aria-pressed={scoringPolicy === 'partial'}
+                  className={`p-3 border-2 text-left ${
+                    scoringPolicy === 'partial'
+                      ? 'border-[var(--accent-cta)] bg-[var(--surface-hover)] pixel-bevel-sm'
+                      : 'border-[var(--border-strong)] bg-[var(--surface-card)]'
+                  }`}
+                >
+                  <div className="text-xs font-bold text-[var(--text-primary)]">
+                    Tính điểm bộ phận (Luyện tập)
+                  </div>
+                  <p className="mt-0.5 text-[11px] text-[var(--text-secondary)]">
+                    Điểm = max(0, (ý đúng − ý sai) / tổng ý đúng).
+                  </p>
+                </button>
               </div>
             </div>
-            <input
-              id="toggle-shuffle-options"
-              type="checkbox"
-              checked={shuffleA}
-              onChange={(e) => setShuffleA(e.target.checked)}
-              className="w-5 h-5 rounded border-slate-300 text-blue-600 accent-blue-600 shrink-0 cursor-pointer"
-            />
-          </label>
-        </div>
+          )}
 
-        {/* Footer Actions */}
-        <div className="flex items-center justify-end gap-3 pt-1">
-          <button
-            type="button"
-            onClick={onClose}
-            className="h-10 px-4 rounded-lg border border-slate-300 bg-white text-slate-700 text-sm font-semibold hover:bg-slate-50 transition-colors"
-          >
-            Hủy
-          </button>
-          <button
-            type="button"
-            onClick={handleStart}
-            className="inline-flex items-center gap-2 h-10 px-5 rounded-lg bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition-colors"
-          >
-            <Play className="w-4 h-4 shrink-0" aria-hidden="true" />
-            <span>Bắt đầu ngay</span>
-          </button>
+          {/* Shuffle Switches */}
+          <div className="border-t-2 border-b-2 border-[var(--border-subtle)] divide-y divide-[var(--border-subtle)]">
+            <label
+              htmlFor="toggle-shuffle-questions"
+              className="flex items-center justify-between gap-4 py-3 cursor-pointer"
+            >
+              <div>
+                <div className="text-sm font-bold text-[var(--text-primary)]">
+                  Xáo trộn thứ tự câu hỏi
+                </div>
+                <div className="text-xs text-[var(--text-muted)]">
+                  Tắt để giữ chuẩn cấu trúc Phần I (1–17) rồi Phần II (18–25)
+                </div>
+              </div>
+              <input
+                id="toggle-shuffle-questions"
+                type="checkbox"
+                checked={shuffleQ}
+                onChange={(e) => setShuffleQ(e.target.checked)}
+                className="w-5 h-5 accent-[var(--accent-cta)] shrink-0 cursor-pointer"
+              />
+            </label>
+
+            <label
+              htmlFor="toggle-shuffle-options"
+              className="flex items-center justify-between gap-4 py-3 cursor-pointer"
+            >
+              <div>
+                <div className="text-sm font-bold text-[var(--text-primary)]">
+                  Xáo trộn thứ tự đáp án (A, B, C, D...)
+                </div>
+                <div className="text-xs text-[var(--text-muted)]">
+                  Nên tắt nếu đề có phương án tham chiếu &ldquo;Cả A và B&rdquo;
+                </div>
+              </div>
+              <input
+                id="toggle-shuffle-options"
+                type="checkbox"
+                checked={shuffleA}
+                onChange={(e) => setShuffleA(e.target.checked)}
+                className="w-5 h-5 accent-[var(--accent-cta)] shrink-0 cursor-pointer"
+              />
+            </label>
+          </div>
+
+          {/* Footer Actions */}
+          <div className="flex items-center justify-end gap-2.5 pt-1">
+            <button
+              type="button"
+              onClick={onClose}
+              className="vp-btn vp-btn-secondary h-10 px-4 text-sm"
+            >
+              Hủy
+            </button>
+            <button
+              type="button"
+              onClick={handleStart}
+              className="vp-btn vp-btn-primary h-10 px-5 text-sm"
+            >
+              <Play className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>Bắt đầu ngay</span>
+            </button>
+          </div>
         </div>
       </div>
     </div>

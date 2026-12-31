@@ -1,16 +1,23 @@
-import { BookOpen, LogOut, Plus } from 'lucide-react';
+import { BookOpen, LayoutDashboard, LogOut, Moon, Palette, Plus, Sun } from 'lucide-react';
 import type { AppView } from '../types/quiz';
+import type { ThemeSettings } from '../utils/theme';
 
 interface HeaderProps {
   currentView: AppView;
+  theme: ThemeSettings;
   onNavigate: (view: AppView) => void;
   onRequestExitQuiz: () => void;
+  onToggleDayMode: () => void;
+  onOpenThemePicker: () => void;
 }
 
 export function Header({
   currentView,
+  theme,
   onNavigate,
   onRequestExitQuiz,
+  onToggleDayMode,
+  onOpenThemePicker,
 }: HeaderProps) {
   const isInQuiz = currentView === 'quiz';
 
@@ -23,74 +30,129 @@ export function Header({
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-slate-200">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 sm:gap-8">
-        {/* Zone 1: Single-line Brand Wordmark */}
+    <header
+      className="sticky top-0 z-40 border-b-2 border-[var(--border-strong)] bg-[var(--surface-panel)]"
+      style={{ boxShadow: '0 2px 0 var(--shadow-color)' }}
+    >
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 h-15 flex items-center justify-between gap-3">
+        {/* Zone 1: Brand */}
         <button
           type="button"
-          onClick={() => handleNavClick('library')}
-          className="inline-flex items-center gap-2 text-base sm:text-lg font-bold tracking-tight text-slate-900 hover:text-blue-600 transition-colors whitespace-nowrap shrink-0"
+          onClick={() => handleNavClick('dashboard')}
+          className="inline-flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 group"
         >
-          <BookOpen className="w-5 h-5 text-blue-600 shrink-0" aria-hidden="true" />
-          <span>Kho Ôn Tập Đề Thi</span>
+          <span
+            className="w-8 h-8 flex items-center justify-center border-2 border-[var(--border-strong)] bg-[var(--accent-cta)] text-[var(--accent-cta-fg)]"
+            style={{ boxShadow: 'var(--shadow-pixel-sm)' }}
+          >
+            <BookOpen className="w-4 h-4" aria-hidden="true" />
+          </span>
+          <span className="flex flex-col leading-tight">
+            <span className="font-heading text-sm sm:text-base font-extrabold tracking-tight text-[var(--text-primary)] group-hover:text-[var(--text-accent)]">
+              PHDLAB
+            </span>
+            <span className="hidden sm:inline font-mono text-[10px] text-[var(--text-muted)]">
+              VanPhong Study Studio
+            </span>
+          </span>
         </button>
 
-        {/* Zone 2: Clean single-line text navigation links */}
+        {/* Zone 2: Navigation Tabs */}
         <nav
           aria-label="Điều hướng chính"
-          className="hidden sm:flex items-center gap-6"
+          className="hidden md:flex items-center gap-1.5"
         >
+          <button
+            type="button"
+            onClick={() => handleNavClick('dashboard')}
+            aria-current={currentView === 'dashboard' ? 'page' : undefined}
+            className={`px-3 py-1.5 text-xs sm:text-sm font-bold border-2 whitespace-nowrap inline-flex items-center gap-1.5 ${
+              currentView === 'dashboard'
+                ? 'border-[var(--border-strong)] bg-[var(--accent-lime)] text-[var(--accent-lime-fg)]'
+                : 'border-transparent text-[var(--text-secondary)] hover:border-[var(--border-subtle)] hover:bg-[var(--surface-hover)]'
+            }`}
+          >
+            <LayoutDashboard className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>Dashboard</span>
+          </button>
           <button
             type="button"
             onClick={() => handleNavClick('library')}
             aria-current={currentView === 'library' ? 'page' : undefined}
-            className={`py-1.5 text-sm font-medium border-b-2 transition-colors whitespace-nowrap shrink-0 ${
+            className={`px-3 py-1.5 text-xs sm:text-sm font-bold border-2 whitespace-nowrap ${
               currentView === 'library'
-                ? 'border-blue-600 text-blue-600'
-                : 'border-transparent text-slate-600 hover:text-slate-900 hover:border-slate-300'
+                ? 'border-[var(--border-strong)] bg-[var(--accent-lime)] text-[var(--accent-lime-fg)]'
+                : 'border-transparent text-[var(--text-secondary)] hover:border-[var(--border-subtle)] hover:bg-[var(--surface-hover)]'
             }`}
           >
-            Kho đề của tôi
+            Kho đề
           </button>
           <button
             type="button"
             onClick={() => handleNavClick('prompt')}
             aria-current={currentView === 'prompt' ? 'page' : undefined}
-            className={`py-1.5 text-sm font-medium border-b-2 transition-colors whitespace-nowrap shrink-0 ${
+            className={`px-3 py-1.5 text-xs sm:text-sm font-bold border-2 whitespace-nowrap ${
               currentView === 'prompt'
-                ? 'border-blue-600 text-blue-600'
-                : 'border-transparent text-slate-600 hover:text-slate-900 hover:border-slate-300'
+                ? 'border-[var(--border-strong)] bg-[var(--accent-lime)] text-[var(--accent-lime-fg)]'
+                : 'border-transparent text-[var(--text-secondary)] hover:border-[var(--border-subtle)] hover:bg-[var(--surface-hover)]'
             }`}
           >
-            Prompt mẫu
+            Prompt JSON
           </button>
         </nav>
 
-        {/* Zone 3: Single Primary Action */}
-        <div className="flex items-center shrink-0">
+        {/* Zone 3: Theme Controls + Primary CTA */}
+        <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={onOpenThemePicker}
+            title="Chọn 6 chủ đề VanPhong & Kiểu chữ"
+            aria-label="Mở bảng chọn chủ đề VanPhong"
+            className="vp-btn vp-btn-secondary h-9 px-2.5 text-xs"
+          >
+            <Palette className="w-4 h-4 shrink-0" aria-hidden="true" />
+            <span className="hidden lg:inline">Giao diện</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={onToggleDayMode}
+            title={
+              theme.dayMode === 'night'
+                ? 'Chuyển sang chế độ Ban Ngày'
+                : 'Chuyển sang chế độ Ban Đêm'
+            }
+            aria-label="Chuyển chế độ sáng tối"
+            className="vp-btn vp-btn-secondary h-9 w-9 p-0"
+          >
+            {theme.dayMode === 'night' ? (
+              <Sun className="w-4 h-4" aria-hidden="true" />
+            ) : (
+              <Moon className="w-4 h-4" aria-hidden="true" />
+            )}
+          </button>
+
           {isInQuiz ? (
             <button
               key="header-exit-quiz"
               type="button"
               onClick={onRequestExitQuiz}
-              className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-lg border border-slate-300 bg-white text-slate-700 text-sm font-semibold hover:bg-slate-50 transition-colors whitespace-nowrap shrink-0"
+              className="vp-btn vp-btn-danger h-9 px-3 text-xs sm:text-sm"
             >
               <LogOut className="w-4 h-4 shrink-0" aria-hidden="true" />
-              <span>Thoát bài làm</span>
+              <span>Thoát bài</span>
             </button>
           ) : (
             <button
               key="header-import-deck"
               type="button"
               onClick={() => onNavigate('import')}
-              className={`inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-lg text-sm font-semibold transition-colors whitespace-nowrap shrink-0 ${
-                currentView === 'import'
-                  ? 'bg-slate-900 text-white hover:bg-slate-800'
-                  : 'bg-blue-600 text-white hover:bg-blue-700'
+              className={`vp-btn h-9 px-3 sm:px-3.5 text-xs sm:text-sm ${
+                currentView === 'import' ? 'vp-btn-lime' : 'vp-btn-primary'
               }`}
             >
               <Plus className="w-4 h-4 shrink-0" aria-hidden="true" />
-              <span>Nạp đề mới</span>
+              <span>Nạp JSON</span>
             </button>
           )}
         </div>

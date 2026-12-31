@@ -1,0 +1,1495 @@
+[
+  {
+    "id": "tthcm_ck_20261_p1",
+    "subjectId": "tthcm",
+    "title": "Ôn Thi Cuối Kỳ 2026.1 — TTHCM Phần 1 (Câu 1–6 · Ch.2 & Ch.3)",
+    "subject": "SSH1151 — Tư tưởng Hồ Chí Minh",
+    "description": "Chuyển hóa từ THAM KHẢO ÔN THI CUỐI KỲ 2026.1 (Câu 1–6): Cơ sở lý luận (Truyền thống, Đông–Tây, Mác–Lênin) & Cách mạng giải phóng dân tộc (15 P1 + 10 P2).",
+    "focus": "Câu 1–4 Chương 2 (Cơ sở hình thành) & Câu 5–6 Chương 3 (Con đường CMVS & Lực lượng)",
+    "tags": [
+      "TTHCM",
+      "CK 2026.1",
+      "Chương 2",
+      "Chương 3"
+    ],
+    "durationMinutes": 35,
+    "createdAt": 1767142000000,
+    "bestScore": null,
+    "builtIn": true,
+    "builtInVersion": 2,
+    "questions": [
+      {
+        "id": "TTHCM-CK1-01",
+        "number": 1,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Truyền thống"
+        ],
+        "title": "Giá trị xuyên suốt của dân tộc",
+        "question": "Trong các giá trị truyền thống tốt đẹp của dân tộc Việt Nam mà Hồ Chí Minh kế thừa, giá trị nào được xác định là giá trị xuyên suốt, cội nguồn sáng tạo và động lực đầu tiên giúp Người tin theo Lênin?",
+        "type": "single",
+        "options": [
+          "Truyền thống cần cù, hiếu học",
+          "Chủ nghĩa yêu nước truyền thống",
+          "Tinh thần lạc quan yêu đời",
+          "Truyền thống khoan dung, độ lượng"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Nhớ lại câu nói nổi tiếng của Hồ Chí Minh về động lực ban đầu đưa Người đến với Lênin và Quốc tế III.",
+        "shortExplanation": "Chủ nghĩa yêu nước truyền thống là giá trị xuyên suốt và động lực đầu tiên đưa Hồ Chí Minh đến với Lênin và Quốc tế III.",
+        "detailedExplanation": "Hồ Chí Minh khẳng định: 'Lúc đầu chính là chủ nghĩa yêu nước chứ chưa phải là chủ nghĩa cộng sản đã giúp tôi tin theo Lênin và đi theo Quốc tế III'. Do đó B đúng.",
+        "explanation": "Hồ Chí Minh khẳng định: 'Lúc đầu chính là chủ nghĩa yêu nước chứ chưa phải là chủ nghĩa cộng sản đã giúp tôi tin theo Lênin và đi theo Quốc tế III'. Do đó B đúng."
+      },
+      {
+        "id": "TTHCM-CK1-02",
+        "number": 2,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Văn hóa phương Đông"
+        ],
+        "title": "Phê phán hạn chế của Nho giáo",
+        "question": "Khi tiếp thu Nho giáo, Hồ Chí Minh KHÔNG kế thừa yếu tố nào sau đây mà kiên quyết phê phán?",
+        "type": "single",
+        "options": [
+          "Tư tưởng nhân trị, đức trị trong quản lý xã hội",
+          "Tinh thần trọng đạo đức trong tu dưỡng con người",
+          "Triết lý hành động, tư tưởng nhập thế giúp đời",
+          "Tư tưởng bảo vệ chế độ phong kiến, phân chia đẳng cấp và trọng nam khinh nữ"
+        ],
+        "correct": [
+          3
+        ],
+        "hint": "Tách bạch giữa giá trị đạo đức/hành động tích cực với tàn dư xã hội phong kiến lạc hậu.",
+        "shortExplanation": "Hồ Chí Minh phê phán mặt tiêu cực của Nho giáo là bảo vệ chế độ phong kiến, phân chia đẳng cấp, trọng nam khinh nữ và chỉ đề cao nghề đọc sách, thi cử.",
+        "detailedExplanation": "A, B, C đều là các mặt tích cực của Nho giáo được Hồ Chí Minh kế thừa và phát triển; riêng D là mặt tiêu cực bị Người phê phán.",
+        "explanation": "A, B, C đều là các mặt tích cực của Nho giáo được Hồ Chí Minh kế thừa và phát triển; riêng D là mặt tiêu cực bị Người phê phán."
+      },
+      {
+        "id": "TTHCM-CK1-03",
+        "number": 3,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Văn hóa phương Đông"
+        ],
+        "title": "Học thuyết Tam dân của Tôn Trung Sơn",
+        "question": "Nội dung học thuyết Tam dân của Tôn Trung Sơn mà Hồ Chí Minh đánh giá có nhiều tư tưởng tiến bộ, có thể vận dụng vào cách mạng Việt Nam là gì?",
+        "type": "single",
+        "options": [
+          "Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc",
+          "Tự do, bình đẳng, bác ái",
+          "Nhân trị, đức trị, lễ trị",
+          "Độc lập, tự chủ, tự cường"
+        ],
+        "correct": [
+          0
+        ],
+        "hint": "Chú ý 3 vế gắn với 'Dân tộc – Dân quyền – Dân sinh'.",
+        "shortExplanation": "Học thuyết Tam dân của Tôn Trung Sơn gồm ba nội dung: 'Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc'.",
+        "detailedExplanation": "A chính xác theo tài liệu ôn tập Câu 2 (Chương 2). B là khẩu hiệu Cách mạng Pháp; C thuộc Nho giáo; D là tinh thần độc lập tự cường.",
+        "explanation": "A chính xác theo tài liệu ôn tập Câu 2 (Chương 2). B là khẩu hiệu Cách mạng Pháp; C thuộc Nho giáo; D là tinh thần độc lập tự cường."
+      },
+      {
+        "id": "TTHCM-CK1-04",
+        "number": 4,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Văn hóa phương Đông"
+        ],
+        "title": "Tư tưởng Lão giáo được kế thừa",
+        "question": "Điểm cốt lõi Hồ Chí Minh chú ý kế thừa ở tư tưởng Lão giáo (Lão Tử) là gì?",
+        "type": "single",
+        "options": [
+          "Đề cao quyền lập pháp và phân quyền nhà nước",
+          "Khuyên con người sống gắn bó, hòa đồng với thiên nhiên, ít ham muốn vật chất, hành động thuận quy luật tự nhiên và xã hội",
+          "Tổ chức các đoàn thể công nhân công nghiệp",
+          "Đấu tranh giai cấp bằng bạo lực cách mạng"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Liên hệ lối sống giản dị, gần gũi thiên nhiên và thuận theo quy luật.",
+        "shortExplanation": "Hồ Chí Minh kế thừa tư tưởng Lão Tử khuyên con người sống gắn bó, hòa đồng với thiên nhiên, ít ham muốn của cải vật chất và hành động đúng quy luật.",
+        "detailedExplanation": "Theo Câu 2 tài liệu ôn thi, Hồ Chí Minh chú ý kế thừa ở Lão giáo lối sống hòa đồng với thiên nhiên, ít lòng ham muốn vật chất và hành động đúng quy luật tự nhiên – xã hội.",
+        "explanation": "Theo Câu 2 tài liệu ôn thi, Hồ Chí Minh chú ý kế thừa ở Lão giáo lối sống hòa đồng với thiên nhiên, ít lòng ham muốn vật chất và hành động đúng quy luật tự nhiên – xã hội."
+      },
+      {
+        "id": "TTHCM-CK1-05",
+        "number": 5,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Văn hóa phương Tây"
+        ],
+        "title": "Ảnh hưởng văn hóa phương Tây đến lựa chọn con đường cứu nước",
+        "question": "Nhận định: 'Tư tưởng văn hóa tiến bộ phương Tây đã chi phối quyết định sự lựa chọn con đường cứu nước của Hồ Chí Minh' là đúng hay sai?",
+        "type": "single",
+        "options": [
+          "Đúng, vì Tuyên ngôn Mỹ và Pháp là kim chỉ nam duy nhất của Người",
+          "Đúng, vì văn hóa phương Tây giúp Người chọn con đường cách mạng tư sản",
+          "Sai, vì văn hóa phương Tây là cơ sở quan trọng nhưng chủ nghĩa Mác–Lênin mới quyết định bản chất và sự lựa chọn con đường cách mạng vô sản",
+          "Sai, vì Hồ Chí Minh hoàn toàn bác bỏ mọi giá trị văn hóa phương Tây"
+        ],
+        "correct": [
+          2
+        ],
+        "hint": "Phân biệt vai trò tiếp thu có chọn lọc của văn hóa phương Tây với vai trò quyết định bản chất của chủ nghĩa Mác–Lênin.",
+        "shortExplanation": "Nhận định đó sai: văn hóa phương Tây góp phần mở rộng tầm nhìn dân chủ, nhân quyền nhưng chủ nghĩa Mác–Lênin mới quyết định bản chất và con đường cứu nước vô sản.",
+        "detailedExplanation": "Hồ Chí Minh tiếp thu có chọn lọc tinh hoa phương Tây (nhân quyền, dân quyền, nhà nước pháp quyền, lòng nhân ái), song phê phán cách mạng tư sản là 'chưa đến nơi' và chọn con đường cách mạng vô sản trên nền tảng chủ nghĩa Mác–Lênin.",
+        "explanation": "Hồ Chí Minh tiếp thu có chọn lọc tinh hoa phương Tây (nhân quyền, dân quyền, nhà nước pháp quyền, lòng nhân ái), song phê phán cách mạng tư sản là 'chưa đến nơi' và chọn con đường cách mạng vô sản trên nền tảng chủ nghĩa Mác–Lênin."
+      },
+      {
+        "id": "TTHCM-CK1-06",
+        "number": 6,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Văn hóa phương Tây"
+        ],
+        "title": "Mốc văn kiện nhân quyền – dân quyền",
+        "question": "Hồ Chí Minh đã kế thừa và phát triển quan điểm nhân quyền, dân quyền thành quyền độc lập, tự do, hạnh phúc của các dân tộc từ hai văn kiện lịch sử nào?",
+        "type": "single",
+        "options": [
+          "Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền & Dân quyền Pháp (1791)",
+          "Hiến chương Liên Hợp Quốc (1945) và Tuyên ngôn Cộng sản (1848)",
+          "Tuyên ngôn Độc lập Mỹ (1789) và Hiến pháp Anh (1689)",
+          "Hiệp ước Véc-xây (1919) và Tuyên ngôn Pháp (1791)"
+        ],
+        "correct": [
+          0
+        ],
+        "hint": "Chú ý đúng cặp tên văn kiện và năm công bố ghi trong tài liệu Câu 3.",
+        "shortExplanation": "Hồ Chí Minh kế thừa Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền Pháp (1791) để phát triển thành quyền của mọi dân tộc.",
+        "detailedExplanation": "Theo Câu 3 tài liệu ôn tập, hai văn kiện gốc được Hồ Chí Minh kế thừa và nâng lên tầm quyền dân tộc là Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền Pháp (1791).",
+        "explanation": "Theo Câu 3 tài liệu ôn tập, hai văn kiện gốc được Hồ Chí Minh kế thừa và nâng lên tầm quyền dân tộc là Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền Pháp (1791)."
+      },
+      {
+        "id": "TTHCM-CK1-07",
+        "number": 7,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Văn hóa phương Tây"
+        ],
+        "title": "Tư tưởng Thiên Chúa giáo được tiếp thu",
+        "question": "Trong văn hóa phương Tây, Hồ Chí Minh đã tiếp thu yếu tố tiến bộ nào của Thiên Chúa giáo?",
+        "type": "single",
+        "options": [
+          "Chế độ thần quyền trung cổ",
+          "Tư tưởng về đức hy sinh và lòng nhân ái",
+          "Học thuyết tam quyền phân lập",
+          "Tư tưởng tự do thương mại tư bản"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Liên hệ giá trị đạo đức hướng về tình thương con người trong Câu 3.",
+        "shortExplanation": "Hồ Chí Minh tiếp thu tư tưởng của Thiên Chúa giáo về 'đức hy sinh, lòng nhân ái' để làm phong phú tinh thần bác ái, yêu thương con người.",
+        "detailedExplanation": "Đáp án B khớp nguyên văn Câu 3 tài liệu ôn thi 2026.1; C thuộc Montesquieu (Khai sáng Pháp).",
+        "explanation": "Đáp án B khớp nguyên văn Câu 3 tài liệu ôn thi 2026.1; C thuộc Montesquieu (Khai sáng Pháp)."
+      },
+      {
+        "id": "TTHCM-CK1-08",
+        "number": 8,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Mác-Lênin"
+        ],
+        "title": "Vai trò quyết định của chủ nghĩa Mác–Lênin",
+        "question": "Cơ sở lý luận nào quyết định bản chất cách mạng, thế giới quan khoa học và phương pháp hành động biện chứng của tư tưởng Hồ Chí Minh?",
+        "type": "single",
+        "options": [
+          "Tinh hoa văn hóa phương Đông",
+          "Chủ nghĩa Tam dân của Tôn Trung Sơn",
+          "Tư tưởng các nhà Khai sáng Pháp",
+          "Chủ nghĩa Mác – Lênin"
+        ],
+        "correct": [
+          3
+        ],
+        "hint": "Tìm nhân tố mang tính quyết định về thế giới quan và phương pháp luận khoa học.",
+        "shortExplanation": "Chủ nghĩa Mác – Lênin là cơ sở lý luận quyết định bản chất cách mạng, thế giới quan khoa học và phương pháp hành động biện chứng của tư tưởng Hồ Chí Minh.",
+        "detailedExplanation": "Theo Câu 4 tài liệu ôn tập, chủ nghĩa Mác–Lênin quyết định bản chất thế giới quan khoa học và phương pháp biện chứng; tư tưởng Hồ Chí Minh là bước nhảy vọt trong lịch sử tư tưởng Việt Nam.",
+        "explanation": "Theo Câu 4 tài liệu ôn tập, chủ nghĩa Mác–Lênin quyết định bản chất thế giới quan khoa học và phương pháp biện chứng; tư tưởng Hồ Chí Minh là bước nhảy vọt trong lịch sử tư tưởng Việt Nam."
+      },
+      {
+        "id": "TTHCM-CK1-09",
+        "number": 9,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Mác-Lênin"
+        ],
+        "title": "Phương thức tiếp thu chủ nghĩa Mác–Lênin",
+        "question": "Cách Hồ Chí Minh tiếp thu và vận dụng chủ nghĩa Mác – Lênin vào cách mạng Việt Nam có đặc điểm nổi bật nào?",
+        "type": "single",
+        "options": [
+          "Rập khuôn nguyên mẫu mô hình Xô-viết vào điều kiện Việt Nam",
+          "Tiếp thu có chọn lọc, không giáo điều máy móc, đồng thời bổ sung và phát triển sáng tạo trong thời đại mới",
+          "Chỉ tiếp thu lý luận kinh tế, bỏ qua lý luận xây dựng Đảng",
+          "Thay thế hoàn toàn truyền thống dân tộc bằng lý luận phương Tây"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Nhớ nguyên tắc chống giáo điều và đóng góp sáng tạo của Hồ Chí Minh.",
+        "shortExplanation": "Hồ Chí Minh tiếp thu chủ nghĩa Mác – Lênin có chọn lọc, chống rập khuôn giáo điều, đồng thời vận dụng sáng tạo và bổ sung phát triển phù hợp thực tiễn Việt Nam.",
+        "detailedExplanation": "Đáp án B phản ánh chính xác Câu 4: Người không những vận dụng sáng tạo mà còn bổ sung, làm phong phú chủ nghĩa Mác–Lênin về dân tộc, cách mạng giải phóng dân tộc, xây dựng Đảng, Nhà nước.",
+        "explanation": "Đáp án B phản ánh chính xác Câu 4: Người không những vận dụng sáng tạo mà còn bổ sung, làm phong phú chủ nghĩa Mác–Lênin về dân tộc, cách mạng giải phóng dân tộc, xây dựng Đảng, Nhà nước."
+      },
+      {
+        "id": "TTHCM-CK1-10",
+        "number": 10,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 3 (CM Giải phóng dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 3",
+          "Con đường CMVS"
+        ],
+        "title": "Đánh giá của Hồ Chí Minh về cách mạng tư sản",
+        "question": "Vì sao Hồ Chí Minh không lựa chọn con đường cách mạng tư sản (như Pháp, Mỹ) cho cách mạng Việt Nam?",
+        "type": "single",
+        "options": [
+          "Vì cách mạng tư sản không có hiến pháp",
+          "Vì cách mạng tư sản chưa từng thành công ở châu Âu",
+          "Vì cách mạng tư sản là cách mạng 'chưa đến nơi': trong nước vẫn bóc lột công nông, bên ngoài vẫn áp bức thuộc địa",
+          "Vì cách mạng tư sản không sử dụng vũ khí hiện đại"
+        ],
+        "correct": [
+          2
+        ],
+        "hint": "Nhớ cụm từ đặc trưng Hồ Chí Minh dùng để nhận xét tính không triệt để của cách mạng Pháp, Mỹ.",
+        "shortExplanation": "Hồ Chí Minh nhận thấy cách mạng tư sản là không triệt để ('chưa đến nơi'): tuy lập nền cộng hòa nhưng trong nước vẫn bóc lột công nông, ngoài nước vẫn áp bức thuộc địa.",
+        "detailedExplanation": "Theo Câu 5 tài liệu ôn tập, đánh giá này cùng bài học thất bại của các phong trào tiền bối và thắng lợi của CMT10 Nga đã đưa Người tới lựa chọn con đường cách mạng vô sản.",
+        "explanation": "Theo Câu 5 tài liệu ôn tập, đánh giá này cùng bài học thất bại của các phong trào tiền bối và thắng lợi của CMT10 Nga đã đưa Người tới lựa chọn con đường cách mạng vô sản."
+      },
+      {
+        "id": "TTHCM-CK1-11",
+        "number": 11,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 3 (CM Giải phóng dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 3",
+          "Con đường CMVS"
+        ],
+        "title": "Hai nội dung cốt lõi của con đường cách mạng vô sản",
+        "question": "Theo tài liệu ôn thi Chương 3, nội dung cốt lõi của con đường cách mạng vô sản ở Việt Nam gồm hai mối quan hệ gắn liền nào?",
+        "type": "single",
+        "options": [
+          "Giải phóng dân tộc gắn liền với giải phóng giai cấp (giải phóng dân tộc là trên hết, trước hết) và Độc lập dân tộc gắn liền với CNXH",
+          "Phát triển thương nghiệp gắn với phong kiến và Cải cách ruộng đất gắn với quân chủ",
+          "Khởi nghĩa từng phần gắn với trung lập quốc tế và Tư hữu hóa hoàn toàn",
+          "Đấu tranh nghị trường gắn với bảo hộ thực dân và Kinh tế tự cấp tự túc"
+        ],
+        "correct": [
+          0
+        ],
+        "hint": "Xem xét thứ tự ưu tiên giữa giải phóng dân tộc và giải phóng giai cấp cùng đích đến xã hội.",
+        "shortExplanation": "Con đường cách mạng vô sản gồm hai nội dung: giải phóng dân tộc gắn liền giải phóng giai cấp (giải phóng dân tộc trên hết, trước hết) và độc lập dân tộc gắn liền với CNXH.",
+        "detailedExplanation": "A khớp nguyên văn 2 gạch đầu dòng nội dung con đường cách mạng vô sản tại Câu 5 tài liệu ôn tập 2026.1.",
+        "explanation": "A khớp nguyên văn 2 gạch đầu dòng nội dung con đường cách mạng vô sản tại Câu 5 tài liệu ôn tập 2026.1."
+      },
+      {
+        "id": "TTHCM-CK1-12",
+        "number": 12,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 3 (CM Giải phóng dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 3",
+          "Con đường CMVS"
+        ],
+        "title": "Nguyên nhân thất bại của các phong trào tiền bối",
+        "question": "Theo phân tích ở Câu 5, các phong trào Cần Vương, Yên Thế, Đông Du, phong trào Phan Chu Trinh cuối thế kỷ XIX – đầu thế kỷ XX đều thất bại chủ yếu do nguyên nhân nào?",
+        "type": "single",
+        "options": [
+          "Nhân dân Việt Nam thiếu tinh thần yêu nước",
+          "Thực dân Pháp chưa thiết lập bộ máy cai trị",
+          "Thiếu đường lối và phương pháp đấu tranh đúng đắn, khoa học trong điều kiện chủ nghĩa đế quốc đã thành hệ thống thế giới",
+          "Không có sự tham gia của tầng lớp sĩ phu"
+        ],
+        "correct": [
+          2
+        ],
+        "hint": "Xác định điểm nghẽn chung nhất khiến cách mạng Việt Nam lâm vào khủng hoảng cuối TK XIX – đầu TK XX.",
+        "shortExplanation": "Các phong trào yêu nước theo hệ tư tưởng phong kiến và dân chủ tư sản đều thất bại do thiếu đường lối và phương pháp đấu tranh đúng đắn, khoa học.",
+        "detailedExplanation": "Đáp án C đúng trực tiếp theo Câu 5: phong trào yêu nước phát triển mạnh nhưng thiếu đường lối, phương pháp khoa học dẫn tới khủng hoảng và bế tắc đường lối cứu nước.",
+        "explanation": "Đáp án C đúng trực tiếp theo Câu 5: phong trào yêu nước phát triển mạnh nhưng thiếu đường lối, phương pháp khoa học dẫn tới khủng hoảng và bế tắc đường lối cứu nước."
+      },
+      {
+        "id": "TTHCM-CK1-13",
+        "number": 13,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 3 (CM Giải phóng dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 3",
+          "Lực lượng cách mạng"
+        ],
+        "title": "Lực lượng là 'gốc', 'chủ', 'nòng cốt' của cách mạng",
+        "question": "Trong khối đại đoàn kết toàn dân tộc làm cách mạng giải phóng dân tộc, Hồ Chí Minh khẳng định lực lượng nào là 'động lực', 'nòng cốt', 'chủ' và 'gốc' của cách mạng?",
+        "type": "single",
+        "options": [
+          "Tư sản dân tộc và địa chủ vừa",
+          "Giai cấp công nhân và giai cấp nông dân",
+          "Tầng lớp học trò và nhà buôn nhỏ",
+          "Đảng Lập hiến và điền chủ lớn"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Tìm hai giai cấp đông đảo nhất, bị áp bức bóc lột nặng nề nhất nên chí cách mạng bền bỉ nhất.",
+        "shortExplanation": "Hồ Chí Minh khẳng định công – nông là 'động lực', 'nòng cốt', 'chủ', 'gốc' cách mạng vì họ đông nhất và bị áp bức bóc lột nặng nề nhất.",
+        "detailedExplanation": "B chính xác theo Câu 6: công nông tay không, thua chỉ mất kiếp khổ, được thì được cả thế giới nên lòng cách mạng bền và gan góc nhất.",
+        "explanation": "B chính xác theo Câu 6: công nông tay không, thua chỉ mất kiếp khổ, được thì được cả thế giới nên lòng cách mạng bền và gan góc nhất."
+      },
+      {
+        "id": "TTHCM-CK1-14",
+        "number": 14,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 3 (CM Giải phóng dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 3",
+          "Lực lượng cách mạng"
+        ],
+        "title": "Thái độ với phú nông, trung tiểu địa chủ chưa phản cách mạng",
+        "question": "Trong Cương lĩnh chính trị đầu tiên của Đảng, Hồ Chí Minh xác định đối sách nào đối với phú nông, trung tiểu địa chủ và tư bản An Nam chưa rõ mặt phản cách mạng?",
+        "type": "single",
+        "options": [
+          "Đánh đổ ngay lập tức như thực dân Pháp",
+          "Giao toàn quyền lãnh đạo cách mạng cho họ",
+          "Lợi dụng, ít lâu mới làm cho họ đứng trung lập; chỉ đánh đổ bộ phận đã ra mặt phản cách mạng",
+          "Cấm họ sinh sống trong nước"
+        ],
+        "correct": [
+          2
+        ],
+        "hint": "Nhớ chiến lược phân hóa kẻ thù, tranh thủ tối đa lực lượng trong Cương lĩnh đầu tiên.",
+        "shortExplanation": "Cương lĩnh xác định: với phú nông, trung tiểu địa chủ, tư bản An Nam chưa rõ mặt phản cách mạng thì lợi dụng, làm cho họ đứng trung lập; chỉ đánh đổ bộ phận ra mặt phản cách mạng.",
+        "detailedExplanation": "C trích đúng tinh thần Cương lĩnh chính trị đầu tiên tại Câu 6; ví dụ bộ phận ra mặt phản cách mạng phải đánh đổ là Đảng Lập hiến.",
+        "explanation": "C trích đúng tinh thần Cương lĩnh chính trị đầu tiên tại Câu 6; ví dụ bộ phận ra mặt phản cách mạng phải đánh đổ là Đảng Lập hiến."
+      },
+      {
+        "id": "TTHCM-CK1-15",
+        "number": 15,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 3 (CM Giải phóng dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 3",
+          "Lực lượng cách mạng"
+        ],
+        "title": "Vai trò của tiểu tư sản, tư sản dân tộc, một bộ phận địa chủ",
+        "question": "Hồ Chí Minh xác định vị trí của tiểu tư sản, tư sản dân tộc và một bộ phận giai cấp địa chủ trong cách mạng giải phóng dân tộc là gì?",
+        "type": "single",
+        "options": [
+          "Kẻ thù trực tiếp của cách mạng",
+          "Lực lượng đứng ngoài cuộc đấu tranh",
+          "Lực lượng lãnh đạo duy nhất",
+          "Bạn đồng minh (bầu bạn cách mạng) của công – nông"
+        ],
+        "correct": [
+          3
+        ],
+        "hint": "Nhớ câu 'ba hạng ấy chỉ là ... của công nông mà thôi'.",
+        "shortExplanation": "Hồ Chí Minh coi tiểu tư sản, tư sản dân tộc và một bộ phận địa chủ là bạn đồng minh ('bầu bạn cách mạng') của công – nông vì họ cũng bị tư bản thực dân áp bức.",
+        "detailedExplanation": "D chính xác theo Câu 6: dù không cực khổ bằng công – nông nhưng họ vẫn có tinh thần chống đế quốc nên cần tập hợp làm bầu bạn cách mạng.",
+        "explanation": "D chính xác theo Câu 6: dù không cực khổ bằng công – nông nhưng họ vẫn có tinh thần chống đế quốc nên cần tập hợp làm bầu bạn cách mạng."
+      },
+      {
+        "id": "TTHCM-CK1-16",
+        "number": 16,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Truyền thống"
+        ],
+        "title": "Các truyền thống văn hóa tốt đẹp của dân tộc Việt Nam",
+        "question": "Theo Câu 1 tài liệu ôn thi 2026.1, những truyền thống tốt đẹp nào của dân tộc Việt Nam đã được Hồ Chí Minh kế thừa và phát triển? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Truyền thống yêu nước kiên cường, bất khuất trong đấu tranh dựng nước và giữ nước.",
+          "Truyền thống đoàn kết, tương thân tương ái, cố kết cộng đồng, thủy chung, khoan dung, độ lượng.",
+          "Tư tưởng đóng cửa tự cô lập, bài trừ hoàn toàn mọi tinh hoa văn hóa bên ngoài.",
+          "Truyền thống cần cù, thông minh, sáng tạo, dũng cảm, quý trọng người hiền tài và tiếp thu tinh hoa văn hóa nhân loại.",
+          "Tinh thần lạc quan yêu đời, niềm tin vào chính mình và sự tất thắng của chân lý, chính nghĩa.",
+          "Tư tưởng phục tùng tuyệt đối đẳng cấp phong kiến."
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "hint": "Rà lại 4 gạch đầu dòng giá trị truyền thống tốt đẹp trong Câu 1 và loại bỏ hai tư tưởng bảo thủ/đóng cửa.",
+        "shortExplanation": "A, B, D, E đúng (đủ 4 nhóm truyền thống tốt đẹp); C và F sai vì trái với tinh thần cởi mở và dân chủ của dân tộc.",
+        "detailedExplanation": "- **A, B, D, E đúng:** Khớp trọn vẹn 4 nhóm giá trị truyền thống được liệt kê tại Câu 1.\n- **C sai:** Dân tộc ta luôn biết tiếp thu tinh hoa văn hóa nhân loại làm phong phú văn hóa mình.\n- **F sai:** Đẳng cấp phong kiến là mặt tiêu cực bị Hồ Chí Minh phê phán.",
+        "explanation": "- **A, B, D, E đúng:** Khớp trọn vẹn 4 nhóm giá trị truyền thống được liệt kê tại Câu 1.\n- **C sai:** Dân tộc ta luôn biết tiếp thu tinh hoa văn hóa nhân loại làm phong phú văn hóa mình.\n- **F sai:** Đẳng cấp phong kiến là mặt tiêu cực bị Hồ Chí Minh phê phán."
+      },
+      {
+        "id": "TTHCM-CK1-17",
+        "number": 17,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Văn hóa phương Đông"
+        ],
+        "title": "Những giá trị tích cực Hồ Chí Minh kế thừa từ Phật giáo",
+        "question": "Theo Câu 2 tài liệu ôn thi, những tư tưởng tích cực nào của Phật giáo đã được Hồ Chí Minh kế thừa và vận dụng? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Tư tưởng vị tha, từ bi bác ái, cứu khổ cứu nạn, thương người như thể thương thân.",
+          "Tư tưởng bạo lực chinh phạt để mở rộng lãnh thổ.",
+          "Đề cao nếp sống đạo đức trong sạch, chăm làm điều thiện.",
+          "Tư tưởng coi trọng lao động.",
+          "Tư tưởng phân chia đẳng cấp trọng nam khinh nữ.",
+          "Vận dụng sáng tạo để đoàn kết đồng bào theo đạo Phật cùng toàn dân xây dựng đất nước."
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "hint": "Phân biệt các giá trị nhân văn, thiện lương, lao động và đoàn kết của Phật giáo với các yếu tố lạc hậu hoặc trái bản chất.",
+        "shortExplanation": "A, C, D, F đúng — đều là các điểm tích cực của Phật giáo được Hồ Chí Minh kế thừa và vận dụng đoàn kết toàn dân.",
+        "detailedExplanation": "- **A, C, D, F đúng:** Nêu trực tiếp ở mục PHẬT GIÁO (Câu 2).\n- **B sai:** Trái hoàn toàn tư tưởng từ bi của Phật giáo.\n- **E sai:** Trọng nam khinh nữ, phân chia đẳng cấp là hạn chế của Nho giáo phong kiến.",
+        "explanation": "- **A, C, D, F đúng:** Nêu trực tiếp ở mục PHẬT GIÁO (Câu 2).\n- **B sai:** Trái hoàn toàn tư tưởng từ bi của Phật giáo.\n- **E sai:** Trọng nam khinh nữ, phân chia đẳng cấp là hạn chế của Nho giáo phong kiến."
+      },
+      {
+        "id": "TTHCM-CK1-18",
+        "number": 18,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Văn hóa phương Đông"
+        ],
+        "title": "Nho giáo và cách tiếp cận văn hóa phương Đông",
+        "question": "Khi phân tích sự tiếp thu Nho giáo và cách sinh viên tiếp cận văn hóa phương Đông hiện nay, những nhận định nào đúng? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Hồ Chí Minh tiếp thu toàn bộ Nho giáo không phê phán.",
+          "Hồ Chí Minh kế thừa tư tưởng nhân trị, đức trị và tinh thần trọng đạo đức tu dưỡng con người của Nho giáo.",
+          "Hồ Chí Minh kế thừa triết lý hành động, tư tưởng nhập thế, hành đạo giúp đời của Nho giáo.",
+          "Hồ Chí Minh phê phán Nho giáo ở chỗ bảo vệ phong kiến, phân chia đẳng cấp, trọng nam khinh nữ, chỉ đề cao đọc sách thi cử.",
+          "Sinh viên hiện nay cần tiếp cận văn hóa phương Đông theo nguyên tắc: hay, phù hợp thì tiếp thu vận dụng; không phù hợp thì loại bỏ.",
+          "Văn hóa phương Đông hoàn toàn không còn giá trị đối với sinh viên hiện đại."
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "hint": "Kiểm tra tính hai mặt (kế thừa chọn lọc + phê phán hạn chế) trong cách Hồ Chí Minh và sinh viên đối xử với Nho giáo/văn hóa phương Đông.",
+        "shortExplanation": "B, C, D, E đúng vì thể hiện đúng quan điểm tiếp thu có chọn lọc và phê phán hạn chế; A và F cực đoan, sai.",
+        "detailedExplanation": "- **B, C, D, E đúng:** Khớp đầy đủ mục NHO GIÁO và phần Giá trị văn hóa phương Đông với sinh viên hiện nay (Câu 2).\n- **A, F sai:** Đều mang tính phiến diện tuyệt đối hóa.",
+        "explanation": "- **B, C, D, E đúng:** Khớp đầy đủ mục NHO GIÁO và phần Giá trị văn hóa phương Đông với sinh viên hiện nay (Câu 2).\n- **A, F sai:** Đều mang tính phiến diện tuyệt đối hóa."
+      },
+      {
+        "id": "TTHCM-CK1-19",
+        "number": 19,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Văn hóa phương Tây"
+        ],
+        "title": "Các nguồn tinh hoa văn hóa phương Tây Hồ Chí Minh tiếp thu",
+        "question": "Trong thời gian trước và trong quá trình hoạt động ở phương Tây, Hồ Chí Minh đã tiếp thu những giá trị tiến bộ nào? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Tư tưởng tự do, bình đẳng, nhân văn, dân chủ và nhà nước pháp quyền của các nhà Khai sáng Pháp (Voltaire, Rousseau, Montesquieu).",
+          "Chủ nghĩa thực dân khai hóa của đế quốc Pháp.",
+          "Khẩu hiệu Tự do – Bình đẳng – Bác ái và quan điểm nhân quyền, dân quyền từ các cuộc cách mạng tư sản Anh, Pháp, Mỹ.",
+          "Lý luận, đường lối của Cách mạng Tháng Mười Nga và Luận cương của Lênin.",
+          "Chủ nghĩa phân biệt chủng tộc châu Âu.",
+          "Tư tưởng về đức hy sinh và lòng nhân ái của Thiên Chúa giáo."
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "hint": "Tách các giá trị nhân văn – dân chủ – cách mạng tiến bộ khỏi tư tưởng thực dân/phân biệt chủng tộc mà Người đấu tranh chống lại.",
+        "shortExplanation": "A, C, D, F đúng — là 4 nhánh tinh hoa phương Tây nêu rõ tại Câu 3; B và E là thứ Hồ Chí Minh kịch liệt lên án.",
+        "detailedExplanation": "- **A, C, D, F đúng:** Khớp nguyên văn 4 nội dung tiếp thu văn hóa phương Tây tại Câu 3.\n- **B, E sai:** Chủ nghĩa thực dân và phân biệt chủng tộc là đối tượng đấu tranh của Hồ Chí Minh.",
+        "explanation": "- **A, C, D, F đúng:** Khớp nguyên văn 4 nội dung tiếp thu văn hóa phương Tây tại Câu 3.\n- **B, E sai:** Chủ nghĩa thực dân và phân biệt chủng tộc là đối tượng đấu tranh của Hồ Chí Minh."
+      },
+      {
+        "id": "TTHCM-CK1-20",
+        "number": 20,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Mác-Lênin"
+        ],
+        "title": "Vai trò toàn diện của chủ nghĩa Mác–Lênin với TTHCM",
+        "question": "Theo Câu 4 tài liệu ôn tập, vai trò của chủ nghĩa Mác – Lênin đối với sự hình thành và phát triển tư tưởng Hồ Chí Minh thể hiện ở những điểm nào? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Quyết định bản chất thế giới quan khoa học và bản chất cách mạng của tư tưởng Hồ Chí Minh.",
+          "Quyết định phương pháp hành động biện chứng của Hồ Chí Minh.",
+          "Làm cho tư tưởng Hồ Chí Minh trở thành bản sao chép nguyên xi không có điểm mới.",
+          "Giúp Hồ Chí Minh tổng kết kiến thức, kinh nghiệm thực tiễn để giải quyết cuộc khủng hoảng đường lối cứu nước cuối TK XIX – đầu TK XX.",
+          "Là nền tảng để Hồ Chí Minh bổ sung, phát triển sáng tạo nhiều luận điểm mới về dân tộc, Đảng và Nhà nước.",
+          "Chỉ có ý nghĩa trong giai đoạn trước năm 1930."
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "hint": "Xét 4 đóng góp cốt lõi của chủ nghĩa Mác–Lênin về thế giới quan, phương pháp luận, giải quyết khủng hoảng đường lối và phát triển sáng tạo.",
+        "shortExplanation": "A, B, D, E đúng; C sai vì Hồ Chí Minh sáng tạo không giáo điều, F sai vì có giá trị xuyên suốt sự nghiệp cách mạng.",
+        "detailedExplanation": "- **A, B, D, E đúng:** Trích chuẩn từ 4 luận điểm của Câu 4.\n- **C, F sai:** Phủ nhận tính sáng tạo và giá trị lâu dài của tư tưởng Hồ Chí Minh.",
+        "explanation": "- **A, B, D, E đúng:** Trích chuẩn từ 4 luận điểm của Câu 4.\n- **C, F sai:** Phủ nhận tính sáng tạo và giá trị lâu dài của tư tưởng Hồ Chí Minh."
+      },
+      {
+        "id": "TTHCM-CK1-21",
+        "number": 21,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 3 (CM Giải phóng dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 3",
+          "Con đường CMVS"
+        ],
+        "title": "Cơ sở thực tiễn – lý luận đưa Hồ Chí Minh chọn con đường CMVS",
+        "question": "Hồ Chí Minh đi đến khẳng định 'Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản' dựa trên những cơ sở nào? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Bài học thất bại của các con đường cứu nước theo khuynh hướng phong kiến (Cần Vương, Yên Thế) và dân chủ tư sản (Phan Bội Châu, Phan Chu Trinh).",
+          "Nhận thức rõ hạn chế không triệt để ('chưa đến nơi') của cách mạng tư sản Pháp, Mỹ.",
+          "Thắng lợi của Cách mạng Tháng Mười Nga (1917) — vừa là cách mạng vô sản vừa là cách mạng giải phóng dân tộc, mở ra thời đại mới.",
+          "Sự trợ giúp vô điều kiện của thực dân Pháp cho thuộc địa.",
+          "Tiếp cận học thuyết cách mạng của chủ nghĩa Mác – Lênin.",
+          "Kinh nghiệm cải cách nửa vời của triều đình phong kiến nhà Nguyễn."
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "hint": "Gom đủ 3 bài học lịch sử thực tiễn (trong nước, tư sản phương Tây, CMT10 Nga) và 1 nền tảng lý luận.",
+        "shortExplanation": "A, B, C, E đúng — là 4 cơ sở trực tiếp tại Câu 5 dẫn đến lựa chọn con đường cách mạng vô sản.",
+        "detailedExplanation": "- **A, B, C, E đúng:** Đầy đủ mạch phân tích tại Câu 5 tài liệu ôn tập.\n- **D, F sai:** Thực dân Pháp bóc lột áp bức, còn triều Nguyễn đầu hàng thực dân.",
+        "explanation": "- **A, B, C, E đúng:** Đầy đủ mạch phân tích tại Câu 5 tài liệu ôn tập.\n- **D, F sai:** Thực dân Pháp bóc lột áp bức, còn triều Nguyễn đầu hàng thực dân."
+      },
+      {
+        "id": "TTHCM-CK1-22",
+        "number": 22,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 3 (CM Giải phóng dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 3",
+          "Con đường CMVS"
+        ],
+        "title": "Ý nghĩa và nội dung con đường cách mạng vô sản",
+        "question": "Những nhận định nào sau đây ĐÚNG về nội dung và ý nghĩa của việc Hồ Chí Minh lựa chọn con đường cách mạng vô sản? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Giải phóng dân tộc gắn liền với giải phóng giai cấp, trong đó giải phóng dân tộc là trên hết và trước hết.",
+          "Giải phóng giai cấp phải hoàn thành xong toàn bộ trước rồi mới đặt vấn đề giải phóng dân tộc.",
+          "Độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
+          "Phù hợp với xu thế phát triển của thời đại và nguyện vọng của dân tộc Việt Nam.",
+          "Giải quyết triệt để cuộc khủng hoảng đường lối cứu nước cuối TK XIX – đầu TK XX.",
+          "Tách rời hoàn toàn cách mạng Việt Nam khỏi phong trào cách mạng thế giới."
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "hint": "Kiểm tra đúng thứ tự ưu tiên 'giải phóng dân tộc là trên hết, trước hết' và tính phù hợp thời đại.",
+        "shortExplanation": "A, C, D, E đúng; B đảo ngược thứ tự ưu tiên của Hồ Chí Minh và F trái tính chất thời đại mới.",
+        "detailedExplanation": "- **A, C, D, E đúng:** Khớp nguyên văn mục Nội dung và Ý nghĩa con đường cách mạng vô sản ở Câu 5.\n- **B, F sai:** Sai bản chất tư tưởng Hồ Chí Minh.",
+        "explanation": "- **A, C, D, E đúng:** Khớp nguyên văn mục Nội dung và Ý nghĩa con đường cách mạng vô sản ở Câu 5.\n- **B, F sai:** Sai bản chất tư tưởng Hồ Chí Minh."
+      },
+      {
+        "id": "TTHCM-CK1-23",
+        "number": 23,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 3 (CM Giải phóng dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 3",
+          "Lực lượng cách mạng"
+        ],
+        "title": "Quan điểm Hồ Chí Minh về sức mạnh quần chúng nhân dân",
+        "question": "Theo Câu 6, những nhận định nào phản ánh đúng quan điểm của Hồ Chí Minh về vai trò và lực lượng quần chúng trong cách mạng giải phóng dân tộc? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Cách mạng là việc chung của cả dân chúng chứ không phải việc của một hai người.",
+          "Sức mạnh quần chúng là điều kiện then chốt bảo đảm thắng lợi: 'Dân khí mạnh thì quân lính nào, súng ống nào cũng không chống lại nổi'.",
+          "Lực lượng cách mạng giải phóng dân tộc chỉ gồm công nhân công nghiệp, loại bỏ nông dân và trí thức.",
+          "Lực lượng cách mạng bao gồm toàn dân tộc (sĩ, nông, công, thương nhất trí chống cường quyền), trừ thực dân và tay sai phản động bán nước.",
+          "Phải dựa chắc vào dân thì kẻ địch không thể nào tiêu diệt được.",
+          "Chỉ cần dựa vào tầng lớp địa chủ lớn là đủ giành thắng lợi."
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "hint": "Đối chiếu quan điểm 'cách mạng là sự nghiệp của quần chúng' và phạm vi tập hợp 'toàn dân tộc trừ Việt gian, thực dân'.",
+        "shortExplanation": "A, B, D, E đúng; C và F đều thu hẹp sai lực lượng đại đoàn kết toàn dân tộc.",
+        "detailedExplanation": "- **A, B, D, E đúng:** Trích chuẩn từ phần đầu Câu 6 tài liệu ôn tập.\n- **C, F sai:** Trái chiến lược đại đoàn kết toàn dân tộc.",
+        "explanation": "- **A, B, D, E đúng:** Trích chuẩn từ phần đầu Câu 6 tài liệu ôn tập.\n- **C, F sai:** Trái chiến lược đại đoàn kết toàn dân tộc."
+      },
+      {
+        "id": "TTHCM-CK1-24",
+        "number": 24,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 3 (CM Giải phóng dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 3",
+          "Lực lượng cách mạng"
+        ],
+        "title": "Phân tích vị trí từng giai tầng trong Cương lĩnh đầu tiên",
+        "question": "Theo Cương lĩnh chính trị đầu tiên và phân tích của Hồ Chí Minh ở Câu 6, những nhận định nào ĐÚNG? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Học trò, nhà buôn nhỏ, điền chủ nhỏ bị coi là kẻ thù chính ngang hàng thực dân Pháp.",
+          "Công nhân và nông dân là động lực, nòng cốt, là 'chủ' và 'gốc' của cách mạng.",
+          "Tiểu tư sản, trí thức, trung nông cần được lôi kéo đi vào phe vô sản giai cấp.",
+          "Nông dân nghèo bị loại ra khỏi mặt trận giải phóng dân tộc.",
+          "Phú nông, trung tiểu địa chủ và tư bản An Nam chưa rõ mặt phản cách mạng thì lợi dụng, làm cho họ đứng trung lập.",
+          "Bộ phận đã ra mặt phản cách mạng (như Đảng Lập hiến) phải kiên quyết đánh đổ."
+        ],
+        "correct": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "hint": "Kiểm tra 4 tầng phân loại lực lượng trong Cương lĩnh chính trị đầu tiên (gốc – lôi kéo – trung lập hóa – đánh đổ).",
+        "shortExplanation": "B, C, E, F đúng — khớp chính xác 4 tầng sách lược lực lượng trong Cương lĩnh; A và D sai hoàn toàn.",
+        "detailedExplanation": "- **B, C, E, F đúng:** Khớp nguyên văn trích dẫn Cương lĩnh đầu tiên ở Câu 6.\n- **A sai:** Ba hạng đó là 'bầu bạn cách mạng' của công nông.\n- **D sai:** Đảng phải 'dựa chắc vào hạng dân cày nghèo'.",
+        "explanation": "- **B, C, E, F đúng:** Khớp nguyên văn trích dẫn Cương lĩnh đầu tiên ở Câu 6.\n- **A sai:** Ba hạng đó là 'bầu bạn cách mạng' của công nông.\n- **D sai:** Đảng phải 'dựa chắc vào hạng dân cày nghèo'."
+      },
+      {
+        "id": "TTHCM-CK1-25",
+        "number": 25,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 2 (Cơ sở lý luận)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 2",
+          "Liên hệ SV"
+        ],
+        "title": "Liên hệ thực tiễn tiếp thu văn hóa Đông – Tây của sinh viên",
+        "question": "Theo phần liên hệ sinh viên ở Câu 2 và Câu 3 tài liệu ôn thi 2026.1, sinh viên Việt Nam hiện nay nên tiếp cận giá trị văn hóa phương Đông và phương Tây như thế nào? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Tiếp thu có chọn lọc: cái gì hay, tiến bộ, phù hợp thì tiếp thu và vận dụng; cái không phù hợp thì kiên quyết không tiếp thu.",
+          "Chối bỏ toàn bộ văn hóa phương Đông để 'Tây hóa' hoàn toàn mới hội nhập được.",
+          "Vận dụng giá trị đạo đức, triết lý hành động và lối sống giản dị của văn hóa phương Đông vào học tập, rèn luyện.",
+          "Tiếp thu tinh thần dân chủ, pháp quyền, lòng nhân ái và phương pháp làm việc biện chứng từ văn hóa phương Tây.",
+          "Tiếp thu mù quáng mọi trào lưu phương Tây không cần phân biệt.",
+          "Kết hợp làm giàu vốn văn hóa cá nhân và giữ gìn bản sắc truyền thống dân tộc."
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "hint": "Loại bỏ 2 phương án cực đoan (chối bỏ truyền thống / tiếp thu mù quáng), giữ 4 hướng vận dụng chọn lọc tích cực.",
+        "shortExplanation": "A, C, D, F đúng — phản ánh đúng phương châm tiếp thu có chọn lọc, kết hợp tinh hoa Đông–Tây với bản sắc dân tộc.",
+        "detailedExplanation": "- **A, C, D, F đúng:** Khớp trực tiếp mục 'Giá trị của văn hóa Phương Đông / Phương Tây đối với SV hiện nay' ở Câu 2 & Câu 3.\n- **B, E sai:** Đều rơi vào thái cực sùng ngoại, mất gốc.",
+        "explanation": "- **A, C, D, F đúng:** Khớp trực tiếp mục 'Giá trị của văn hóa Phương Đông / Phương Tây đối với SV hiện nay' ở Câu 2 & Câu 3.\n- **B, E sai:** Đều rơi vào thái cực sùng ngoại, mất gốc."
+      }
+    ]
+  },
+  {
+    "id": "tthcm_ck_20261_p2",
+    "subjectId": "tthcm",
+    "title": "Ôn Thi Cuối Kỳ 2026.1 — TTHCM Phần 2 (Câu 7–11 · Ch.4, 5 & 6)",
+    "subject": "SSH1151 — Tư tưởng Hồ Chí Minh",
+    "description": "Chuyển hóa từ THAM KHẢO ÔN THI CUỐI KỲ 2026.1 (Câu 7–11): Đảng & Nhà nước pháp quyền, Đại đoàn kết dân tộc, Đạo đức & Văn hóa (15 P1 + 10 P2).",
+    "focus": "Câu 7–8 Chương 4, Câu 9 Chương 5 & Câu 10–11 Chương 6",
+    "tags": [
+      "TTHCM",
+      "CK 2026.1",
+      "Chương 4",
+      "Chương 5",
+      "Chương 6"
+    ],
+    "durationMinutes": 35,
+    "createdAt": 1767142001000,
+    "bestScore": null,
+    "builtIn": true,
+    "builtInVersion": 2,
+    "questions": [
+      {
+        "id": "TTHCM-CK2-01",
+        "number": 1,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 4 (Đảng & Nhà nước pháp quyền)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 4",
+          "Xây dựng Đảng"
+        ],
+        "title": "Nguyên tắc tổ chức cơ bản nhất của Đảng",
+        "question": "Theo Hồ Chí Minh, nguyên tắc tổ chức cơ bản nhất để xây dựng Đảng trở thành tổ chức chặt chẽ, phát huy sức mạnh cả cá nhân lẫn tập thể là nguyên tắc nào?",
+        "type": "single",
+        "options": [
+          "Đoàn kết quốc tế",
+          "Tập trung dân chủ",
+          "Phân quyền tam quyền",
+          "Tự do tuyệt đối"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Nhớ nguyên tắc cốt lõi gắn liền với 'thiểu số phục tùng đa số' và mở rộng thảo luận của đảng viên.",
+        "shortExplanation": "Tập trung dân chủ là nguyên tắc tổ chức cơ bản nhất trong xây dựng Đảng Cộng sản Việt Nam.",
+        "detailedExplanation": "Theo Câu 7 tài liệu ôn tập, tập trung dân chủ là nguyên tắc tổ chức cơ bản nhất, có quan hệ biện chứng chặt chẽ giữa tập trung trên nền tảng dân chủ và dân chủ dưới sự chỉ đạo của tập trung.",
+        "explanation": "Theo Câu 7 tài liệu ôn tập, tập trung dân chủ là nguyên tắc tổ chức cơ bản nhất, có quan hệ biện chứng chặt chẽ giữa tập trung trên nền tảng dân chủ và dân chủ dưới sự chỉ đạo của tập trung."
+      },
+      {
+        "id": "TTHCM-CK2-02",
+        "number": 2,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 4 (Đảng & Nhà nước pháp quyền)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 4",
+          "Xây dựng Đảng"
+        ],
+        "title": "Tập thể lãnh đạo, cá nhân phụ trách",
+        "question": "Theo Hồ Chí Minh, nếu 'không cá nhân phụ trách' sau khi tập thể đã bàn bạc xong kế hoạch thì sẽ sinh ra tệ nạn gì?",
+        "type": "single",
+        "options": [
+          "Độc đoán, bao biện",
+          "Thiếu dân chủ trong thảo luận",
+          "Người này ỷ lại, ủy cho người kia, không ai thi hành — 'cha chung không ai khóc', 'nhiều sãi không ai đóng cửa chùa'",
+          "Mất quyền bảo lưu ý kiến"
+        ],
+        "correct": [
+          2
+        ],
+        "hint": "Phân biệt hậu quả của 'không tập thể lãnh đạo' (độc đoán) với 'không cá nhân phụ trách' (đùn đẩy).",
+        "shortExplanation": "Không cá nhân phụ trách sẽ sinh tệ đùn đẩy trách nhiệm ('cha chung không ai khóc', 'nhiều sãi không ai đóng cửa chùa'), việc gì cũng không xong.",
+        "detailedExplanation": "Theo Câu 7: 'Lãnh đạo không tập thể' dẫn tới độc đoán, bao biện (A); còn 'không cá nhân phụ trách' dẫn tới tệ đùn đẩy, không ai thi hành (C).",
+        "explanation": "Theo Câu 7: 'Lãnh đạo không tập thể' dẫn tới độc đoán, bao biện (A); còn 'không cá nhân phụ trách' dẫn tới tệ đùn đẩy, không ai thi hành (C)."
+      },
+      {
+        "id": "TTHCM-CK2-03",
+        "number": 3,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 4 (Đảng & Nhà nước pháp quyền)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 4",
+          "Xây dựng Đảng"
+        ],
+        "title": "Nguyên tắc Tự phê bình và phê bình",
+        "question": "Hồ Chí Minh ví việc thực hiện nguyên tắc 'tự phê bình và phê bình' cần phải tiến hành thường xuyên như việc gì hằng ngày?",
+        "type": "single",
+        "options": [
+          "Như hàng ngày rửa mặt",
+          "Như đi cày ngoài đồng",
+          "Như đọc sách mỗi tháng",
+          "Như họp tổng kết cuối năm"
+        ],
+        "correct": [
+          0
+        ],
+        "hint": "Nhớ hình ảnh so sánh quen thuộc, gần gũi nhất của Bác Hồ về tính thường xuyên của tự phê bình.",
+        "shortExplanation": "Hồ Chí Minh dạy: 'Tự phê bình, phê bình phải thường xuyên như hàng ngày rửa mặt' và phải 'tiên trách kỷ, hậu trách nhân'.",
+        "detailedExplanation": "A đúng nguyên văn theo Câu 7. Tự phê bình và phê bình là quy luật phát triển của Đảng.",
+        "explanation": "A đúng nguyên văn theo Câu 7. Tự phê bình và phê bình là quy luật phát triển của Đảng."
+      },
+      {
+        "id": "TTHCM-CK2-04",
+        "number": 4,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 4 (Đảng & Nhà nước pháp quyền)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 4",
+          "Xây dựng Đảng"
+        ],
+        "title": "Phương châm phân loại quần chúng để vận động",
+        "question": "Khi căn dặn về việc gần dân và vận động quần chúng (Câu 7), Hồ Chí Minh nêu ở đâu có quần chúng cũng có ba hạng (tiên tiến, vừa vừa, kém) và yêu cầu Đảng xử lý thế nào?",
+        "type": "single",
+        "options": [
+          "Chỉ làm việc với hạng tiên tiến, bỏ mặc hai hạng còn lại",
+          "Dùng mệnh lệnh cưỡng ép hạng kém",
+          "Dựa vào hạng tiên tiến làm hạt nhân, lôi kéo hạng vừa vừa và thu hẹp hạng kém",
+          "Chia rẽ hạng tiên tiến với hạng vừa vừa"
+        ],
+        "correct": [
+          2
+        ],
+        "hint": "Nhớ vai trò 'hạt nhân' của hạng tiên tiến và nguyên tắc không cưỡng ép dân.",
+        "shortExplanation": "Cần dựa vào hạng tiên tiến làm hạt nhân, lôi kéo hạng vừa vừa, thu hẹp hạng kém và khéo tuyên truyền vận động, không cưỡng ép dân.",
+        "detailedExplanation": "C khớp nguyên văn chỉ dẫn của Hồ Chí Minh tại mục 'Đảng phải liên hệ mật thiết với dân' (Câu 7).",
+        "explanation": "C khớp nguyên văn chỉ dẫn của Hồ Chí Minh tại mục 'Đảng phải liên hệ mật thiết với dân' (Câu 7)."
+      },
+      {
+        "id": "TTHCM-CK2-05",
+        "number": 5,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 4 (Đảng & Nhà nước pháp quyền)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 4",
+          "Nhà nước pháp quyền"
+        ],
+        "title": "Hai mốc lịch sử lập Nhà nước hợp hiến",
+        "question": "Hai mốc thời gian đánh dấu cuộc Tổng tuyển cử dân chủ đầu tiên và phiên họp đầu tiên của Quốc hội khóa I bầu Chính phủ hợp hiến đầu tiên ở nước ta là:",
+        "type": "single",
+        "options": [
+          "02/09/1945 và 19/12/1946",
+          "06/01/1946 và 02/03/1946",
+          "03/02/1930 và 06/01/1946",
+          "02/03/1946 và 09/11/1946"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Nhớ ngày Tổng tuyển cử đầu tháng 1/1946 và ngày họp Quốc hội khóa I đầu tháng 3/1946.",
+        "shortExplanation": "Ngày 06/01/1946 diễn ra Tổng tuyển cử đầu tiên; ngày 02/03/1946 Quốc hội khóa I họp phiên đầu tiên bầu Chính phủ Liên hiệp kháng chiến hợp hiến.",
+        "detailedExplanation": "B chính xác tuyệt đối theo Câu 8 tài liệu ôn tập 2026.1.",
+        "explanation": "B chính xác tuyệt đối theo Câu 8 tài liệu ôn tập 2026.1."
+      },
+      {
+        "id": "TTHCM-CK2-06",
+        "number": 6,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 4 (Đảng & Nhà nước pháp quyền)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 4",
+          "Nhà nước pháp quyền"
+        ],
+        "title": "Tám chữ vàng cho cán bộ ngành tư pháp",
+        "question": "Trong thư gửi Hội nghị tư pháp toàn quốc (Câu 8), Hồ Chí Minh căn dặn cán bộ thi hành pháp luật phải nêu cao tấm gương gì cho nhân dân noi theo?",
+        "type": "single",
+        "options": [
+          "Cần, kiệm, liêm, chính",
+          "Trung với nước, hiếu với dân",
+          "Phụng công, thủ pháp, chí công, vô tư",
+          "Tiên trách kỷ, hậu trách nhân"
+        ],
+        "correct": [
+          2
+        ],
+        "hint": "Tìm 8 chữ gắn trực tiếp với việc phụng sự việc công và tuân thủ pháp luật.",
+        "shortExplanation": "Hồ Chí Minh căn dặn cán bộ tư pháp phải nêu cao gương 'phụng công, thủ pháp, chí công, vô tư' cho nhân dân noi theo.",
+        "detailedExplanation": "C trích đúng bức thư gửi Hội nghị tư pháp toàn quốc tại Câu 8 (Nhà nước thượng tôn pháp luật).",
+        "explanation": "C trích đúng bức thư gửi Hội nghị tư pháp toàn quốc tại Câu 8 (Nhà nước thượng tôn pháp luật)."
+      },
+      {
+        "id": "TTHCM-CK2-07",
+        "number": 7,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 5 (Đại đoàn kết dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 5",
+          "Đại đoàn kết"
+        ],
+        "title": "Lực lượng nền tảng và 'hạt nhân' của khối đại đoàn kết",
+        "question": "Theo Câu 9 tài liệu ôn thi, lực lượng NỀN TẢNG và yếu tố HẠT NHÂN của khối đại đoàn kết toàn dân tộc lần lượt là gì?",
+        "type": "single",
+        "options": [
+          "Nền tảng: tư sản và trí thức; Hạt nhân: Quốc hội",
+          "Nền tảng: công nhân, nông dân và trí thức; Hạt nhân: sự đoàn kết và thống nhất trong Đảng",
+          "Nền tảng: quân đội; Hạt nhân: Công đoàn",
+          "Nền tảng: nông dân; Hạt nhân: các tôn giáo"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Nhớ hình ảnh 'nền của nhà, gốc của cây' (3 lực lượng) và điều kiện cốt lõi cho đoàn kết ngoài xã hội.",
+        "shortExplanation": "Nền tảng khối đại đoàn kết là liên minh công nhân – nông dân – trí thức; 'hạt nhân' là sự đoàn kết và thống nhất trong Đảng.",
+        "detailedExplanation": "B khớp chính xác Câu 9: công nhân, nông dân, trí thức là nền gốc; đoàn kết thống nhất trong Đảng là hạt nhân bảo đảm đoàn kết ngoài xã hội.",
+        "explanation": "B khớp chính xác Câu 9: công nhân, nông dân, trí thức là nền gốc; đoàn kết thống nhất trong Đảng là hạt nhân bảo đảm đoàn kết ngoài xã hội."
+      },
+      {
+        "id": "TTHCM-CK2-08",
+        "number": 8,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 5 (Đại đoàn kết dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 5",
+          "Đại đoàn kết"
+        ],
+        "title": "Vai trò của Đảng trong Mặt trận Dân tộc Thống nhất",
+        "question": "Trong Mặt trận Dân tộc Thống nhất (Câu 9), Đảng Cộng sản Việt Nam giữ vai trò như thế nào?",
+        "type": "single",
+        "options": [
+          "Đứng ngoài Mặt trận để giám sát hành chính",
+          "Chỉ là một thành viên ngang hàng, không giữ vai trò lãnh đạo",
+          "Thay thế hoàn toàn mọi đoàn thể quần chúng khác",
+          "Vừa là một thành viên, vừa là lực lượng lãnh đạo của Mặt trận"
+        ],
+        "correct": [
+          3
+        ],
+        "hint": "Chú ý tính hai mặt trong vị thế của Đảng bên trong Mặt trận Dân tộc Thống nhất.",
+        "shortExplanation": "Trong Mặt trận Dân tộc Thống nhất, Đảng Cộng sản vừa là một thành viên, vừa là lực lượng lãnh đạo.",
+        "detailedExplanation": "D chính xác theo mục Ba là (Phương thức xây dựng khối đại đoàn kết dân tộc — Câu 9).",
+        "explanation": "D chính xác theo mục Ba là (Phương thức xây dựng khối đại đoàn kết dân tộc — Câu 9)."
+      },
+      {
+        "id": "TTHCM-CK2-09",
+        "number": 9,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Đạo đức"
+        ],
+        "title": "Phẩm chất đạo đức bao trùm quan trọng nhất",
+        "question": "Trong 4 chuẩn mực đạo đức cách mạng theo tư tưởng Hồ Chí Minh (Câu 10), phẩm chất nào là bao trùm, quan trọng nhất và chi phối các phẩm chất đạo đức khác?",
+        "type": "single",
+        "options": [
+          "Trung với nước, hiếu với dân",
+          "Cần, kiệm, liêm, chính",
+          "Thương yêu con người",
+          "Tinh thần quốc tế trong sáng"
+        ],
+        "correct": [
+          0
+        ],
+        "hint": "Phân biệt 'phẩm chất bao trùm nhất' (a) với 'nội dung cốt lõi gắn hoạt động hằng ngày' (b).",
+        "shortExplanation": "'Trung với nước, hiếu với dân' là phẩm chất đạo đức bao trùm quan trọng nhất, chi phối mọi phẩm chất đạo đức khác.",
+        "detailedExplanation": "A đúng theo Câu 10a; Cần–Kiệm–Liêm–Chính–Chí công vô tư (B) là nội dung cốt lõi gắn hoạt động hằng ngày và là biểu hiện cụ thể của 'trung với nước, hiếu với dân'.",
+        "explanation": "A đúng theo Câu 10a; Cần–Kiệm–Liêm–Chính–Chí công vô tư (B) là nội dung cốt lõi gắn hoạt động hằng ngày và là biểu hiện cụ thể của 'trung với nước, hiếu với dân'."
+      },
+      {
+        "id": "TTHCM-CK2-10",
+        "number": 10,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Đạo đức"
+        ],
+        "title": "Ba mối quan hệ thể hiện chữ 'Chính'",
+        "question": "Theo Hồ Chí Minh (Câu 10b), đức tính 'Chính' (không tà, thẳng thắn, đứng đắn) được thể hiện rõ trong ba mối quan hệ nào?",
+        "type": "single",
+        "options": [
+          "Đối với gia đình, đối với trường học, đối với quốc tế",
+          "Đối với mình, đối với người, đối với việc",
+          "Đối với cấp trên, đối với cấp dưới, đối với kẻ thù",
+          "Đối với quá khứ, đối với hiện tại, đối với tương lai"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Nhớ 3 trục: tự kiểm điểm bản thân – chân thành với đồng chí/nhân dân – đặt việc công lên trước việc tư.",
+        "shortExplanation": "Chữ 'Chính' thể hiện trên 3 mối quan hệ: Đối với mình (không tự cao, tự kiểm điểm), Đối với người (chân thành, không nịnh trên khinh dưới), Đối với việc (để việc công lên trên việc tư).",
+        "detailedExplanation": "B khớp nguyên văn phân tích chữ 'Chính' tại Câu 10b tài liệu ôn thi 2026.1.",
+        "explanation": "B khớp nguyên văn phân tích chữ 'Chính' tại Câu 10b tài liệu ôn thi 2026.1."
+      },
+      {
+        "id": "TTHCM-CK2-11",
+        "number": 11,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Đạo đức"
+        ],
+        "title": "Thứ ham duy nhất của người giữ chữ 'Liêm'",
+        "question": "Hồ Chí Minh viết: 'Liêm là không tham địa vị. Không tham tiền tài. Không tham sung sướng. Không ham người tâng bốc mình. Chỉ có một thứ ham là...'",
+        "type": "single",
+        "options": [
+          "Ham giàu sang, phú quý",
+          "Ham quyền lực để quản lý",
+          "Ham học, ham làm, ham tiến bộ",
+          "Ham danh tiếng lâu dài"
+        ],
+        "correct": [
+          2
+        ],
+        "hint": "Nhớ bộ 3 động từ tích cực gắn với tự rèn luyện và cống hiến.",
+        "shortExplanation": "Theo Hồ Chí Minh, người giữ chữ Liêm chỉ có một thứ ham duy nhất là 'ham học, ham làm, ham tiến bộ'.",
+        "detailedExplanation": "C trích nguyên văn định nghĩa chữ Liêm tại Câu 10b; đồng thời Bác nhấn mạnh 'Có Kiệm mới Liêm được'.",
+        "explanation": "C trích nguyên văn định nghĩa chữ Liêm tại Câu 10b; đồng thời Bác nhấn mạnh 'Có Kiệm mới Liêm được'."
+      },
+      {
+        "id": "TTHCM-CK2-12",
+        "number": 12,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Đạo đức"
+        ],
+        "title": "Bản chất của 'Chí công vô tư'",
+        "question": "Theo Hồ Chí Minh (Câu 10b), thực chất của phẩm chất 'Chí công vô tư' gắn liền với cuộc đấu tranh chống lại điều gì?",
+        "type": "single",
+        "options": [
+          "Chống tinh thần đoàn kết",
+          "Chống chủ nghĩa cá nhân",
+          "Chống lao động tập thể",
+          "Chống việc học tập văn hóa"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Liên hệ câu 'lo trước thiên hạ, vui sau thiên hạ' và mặt đối lập trực tiếp của lợi ích chung.",
+        "shortExplanation": "'Chí công vô tư' là hoàn toàn vì lợi ích chung, công tâm, thực chất là chống chủ nghĩa cá nhân và tiếp nối cần, kiệm, liêm, chính.",
+        "detailedExplanation": "B khớp nguyên văn Câu 10b tài liệu ôn tập.",
+        "explanation": "B khớp nguyên văn Câu 10b tài liệu ôn tập."
+      },
+      {
+        "id": "TTHCM-CK2-13",
+        "number": 13,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Văn hóa"
+        ],
+        "title": "Thời điểm Hồ Chí Minh định nghĩa văn hóa theo nghĩa rộng",
+        "question": "Hồ Chí Minh đưa ra định nghĩa duy nhất về văn hóa theo nghĩa rộng nhất ('Vì lẽ sinh tồn cũng như mục đích của cuộc sống...') vào thời điểm nào?",
+        "type": "single",
+        "options": [
+          "Tháng 2/1930",
+          "Tháng 5/1941",
+          "Tháng 8/1943",
+          "Tháng 9/1945"
+        ],
+        "correct": [
+          2
+        ],
+        "hint": "Nhớ mốc thời gian gắn với cuối tập Nhật ký trong tù năm 1943.",
+        "shortExplanation": "Tháng 8/1943 là lần duy nhất Hồ Chí Minh đưa ra định nghĩa văn hóa theo nghĩa rộng nhất (toàn bộ sáng tạo vật chất và tinh thần vì lẽ sinh tồn).",
+        "detailedExplanation": "C chính xác theo Câu 11a. Từ sau Cách mạng Tháng Tám, Người thường bàn về văn hóa theo nghĩa hẹp là đời sống tinh thần thuộc kiến trúc thượng tầng.",
+        "explanation": "C chính xác theo Câu 11a. Từ sau Cách mạng Tháng Tám, Người thường bàn về văn hóa theo nghĩa hẹp là đời sống tinh thần thuộc kiến trúc thượng tầng."
+      },
+      {
+        "id": "TTHCM-CK2-14",
+        "number": 14,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Văn hóa"
+        ],
+        "title": "Quan hệ giữa văn hóa với chính trị và kinh tế",
+        "question": "Theo quan điểm Hồ Chí Minh (Câu 11b), vị trí và vai trò của văn hóa trong mối quan hệ với chính trị và kinh tế là gì?",
+        "type": "single",
+        "options": [
+          "Văn hóa đứng hoàn toàn ngoài chính trị và thụ động lệ thuộc tuyệt đối vào kinh tế",
+          "Văn hóa thuộc kiến trúc thượng tầng nhưng không đứng ngoài mà ở trong chính trị và kinh tế, có vai trò tác động tích cực trở lại kinh tế",
+          "Kinh tế phụ thuộc hoàn toàn vào văn hóa, chính trị đứng dưới văn hóa",
+          "Chỉ cần phát triển kinh tế, không cần quan tâm văn hóa"
+        ],
+        "correct": [
+          1
+        ],
+        "hint": "Nhớ cụm 'văn hóa không thể đứng ngoài mà phải ở trong chính trị, trong kinh tế' và tác động hai chiều.",
+        "shortExplanation": "Bốn lĩnh vực chính trị – kinh tế – văn hóa – xã hội quan trọng ngang nhau; văn hóa ở trong chính trị và kinh tế, phục vụ nhiệm vụ chính trị và tác động tích cực trở lại kinh tế.",
+        "detailedExplanation": "B chuẩn xác theo Câu 11b: cơ sở hạ tầng kiến thiết thì văn hóa có điều kiện phát triển, nhưng văn hóa không thụ động mà tác động tích cực trở lại kinh tế.",
+        "explanation": "B chuẩn xác theo Câu 11b: cơ sở hạ tầng kiến thiết thì văn hóa có điều kiện phát triển, nhưng văn hóa không thụ động mà tác động tích cực trở lại kinh tế."
+      },
+      {
+        "id": "TTHCM-CK2-15",
+        "number": 15,
+        "part": 1,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Văn hóa"
+        ],
+        "title": "Gốc và điều kiện tiếp thu văn hóa nhân loại",
+        "question": "Trong mối quan hệ giữa giữ gìn bản sắc văn hóa dân tộc và tiếp thu văn hóa nhân loại (Câu 11b), Hồ Chí Minh khẳng định yếu tố nào phải làm GỐC?",
+        "type": "single",
+        "options": [
+          "Văn hóa phương Tây làm gốc",
+          "Văn hóa cổ đại phương Đông làm gốc",
+          "Văn hóa toàn cầu đồng nhất làm gốc",
+          "Văn hóa dân tộc làm gốc, là điều kiện và cơ sở để tiếp thu văn hóa nhân loại"
+        ],
+        "correct": [
+          3
+        ],
+        "hint": "Nhớ mối quan hệ giữa giữ gìn cốt cách dân tộc và mục đích làm giàu văn hóa Việt Nam.",
+        "shortExplanation": "Hồ Chí Minh khẳng định phải lấy văn hóa dân tộc làm gốc — đó là điều kiện, cơ sở để tiếp thu toàn diện tinh hoa văn hóa nhân loại theo tiêu chí hay, tốt thì học.",
+        "detailedExplanation": "D khớp nguyên văn đoạn cuối Câu 11b tài liệu ôn thi 2026.1.",
+        "explanation": "D khớp nguyên văn đoạn cuối Câu 11b tài liệu ôn thi 2026.1."
+      },
+      {
+        "id": "TTHCM-CK2-16",
+        "number": 16,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 4 (Đảng & Nhà nước pháp quyền)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 4",
+          "Xây dựng Đảng"
+        ],
+        "title": "Biện chứng giữa Tập trung dân chủ và Tập thể lãnh đạo – Cá nhân phụ trách",
+        "question": "Theo Câu 7, những nhận định nào sau đây ĐÚNG về nguyên tắc 'Tập trung dân chủ' và 'Tập thể lãnh đạo, cá nhân phụ trách'? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Tập trung là thiểu số phục tùng đa số, cấp dưới phục tùng cấp trên, địa phương phục tùng Trung ương, chấp hành Điều lệ Đảng.",
+          "Dân chủ là tạo điều kiện để mọi đảng viên phát biểu ý kiến, trình bày sáng kiến và có quyền bảo lưu ý kiến.",
+          "Lãnh đạo không tập thể sẽ dẫn tới độc đoán, bao biện, hỏng việc.",
+          "Việc nhỏ nhặt vụn vặt đến đâu cũng bắt buộc phải chờ cả tập thể họp bàn mới được làm.",
+          "Tập trung phải trên nền tảng dân chủ và dân chủ phải dưới sự chỉ đạo của tập trung.",
+          "Cá nhân phụ trách nghĩa là được phép lấn át nghị quyết tập thể."
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "hint": "Kiểm tra tính linh hoạt và mối quan hệ hai chiều của nguyên tắc; loại hai thái cực cứng nhắc/độc đoán.",
+        "shortExplanation": "A, B, C, E đúng; D sai vì Bác dặn không để việc nhỏ nhặt vụn vặt cũng chờ tập thể, F sai vì không được vin trách nhiệm cá nhân lấn át tập thể.",
+        "detailedExplanation": "- **A, B, C, E đúng:** Khớp trọn vẹn phân tích nguyên tắc Tập trung dân chủ (Câu 7).\n- **D, F sai:** Bác Hồ nhắc rõ cần linh hoạt, tránh cả hai thái cực này.",
+        "explanation": "- **A, B, C, E đúng:** Khớp trọn vẹn phân tích nguyên tắc Tập trung dân chủ (Câu 7).\n- **D, F sai:** Bác Hồ nhắc rõ cần linh hoạt, tránh cả hai thái cực này."
+      },
+      {
+        "id": "TTHCM-CK2-17",
+        "number": 17,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 4 (Đảng & Nhà nước pháp quyền)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 4",
+          "Xây dựng Đảng"
+        ],
+        "title": "Mục đích, thái độ và phương pháp Tự phê bình và phê bình",
+        "question": "Theo tư tưởng Hồ Chí Minh (Câu 7), thực hiện nguyên tắc 'Tự phê bình và phê bình' cần bảo đảm những yêu cầu nào? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Phải tự phê bình trước rồi mới phê bình người khác ('Tiên trách kỷ, hậu trách nhân').",
+          "Chỉ được phê bình kín trong nội bộ, tuyệt đối không được tự phê bình trước quần chúng.",
+          "Mục đích là giúp nhau tiến bộ, sửa chữa khuyết điểm, làm cái thiện nảy nở và cái ác mất dần.",
+          "Đảng nên giấu giếm khuyết điểm để giữ uy tín bên ngoài.",
+          "Thái độ phải thật thà, nhân ái: 'phê bình việc làm chứ không phê bình người', không soi mói chua cay hay trù dập.",
+          "Phương pháp phải công khai có tổ chức, dân chủ, mềm dẻo khéo léo, cụ thể chính xác ('nói có sách, mách có chứng')."
+        ],
+        "correct": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "hint": "Đối chiếu mục đích – thái độ – phương pháp và câu nói nổi tiếng 'Một đảng mà giấu giếm khuyết điểm là một Đảng hỏng'.",
+        "shortExplanation": "A, C, E, F đúng; B sai vì Bác yêu cầu đồng thời tự phê bình trước quần chúng, D sai vì giấu khuyết điểm là Đảng hỏng.",
+        "detailedExplanation": "- **A, C, E, F đúng:** Khớp đầy đủ mục Tự phê bình và phê bình (Câu 7).\n- **B, D sai:** Trái trực tiếp quan điểm công khai, thẳng thắn của Hồ Chí Minh.",
+        "explanation": "- **A, C, E, F đúng:** Khớp đầy đủ mục Tự phê bình và phê bình (Câu 7).\n- **B, D sai:** Trái trực tiếp quan điểm công khai, thẳng thắn của Hồ Chí Minh."
+      },
+      {
+        "id": "TTHCM-CK2-18",
+        "number": 18,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 4 (Đảng & Nhà nước pháp quyền)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 4",
+          "Xây dựng Đảng"
+        ],
+        "title": "Trách nhiệm hai chiều trong mối quan hệ Đảng – Dân",
+        "question": "Trong củng cố mối quan hệ mật thiết giữa Đảng và Nhân dân (Câu 7), Hồ Chí Minh đặt ra những yêu cầu nào cho hai chủ thể? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Cán bộ, đảng viên phải xác định là đày tớ trung thành, công bộc của dân; muốn làm thầy dân trước hết phải làm học trò dân.",
+          "Đảng cầm quyền phải chăm lo toàn diện đời sống nhân dân ('lo tương cà mắm muối cho dân'); dân đói thì Đảng và Chính phủ có lỗi.",
+          "Dân làm chủ chỉ có quyền đòi hỏi mà không cần làm nghĩa vụ đóng thuế hay tuân thủ pháp luật.",
+          "Nhân dân có quyền phê bình Chính phủ khi có khuyết điểm ('phê bình chứ không phải là chửi'), thậm chí đuổi Chính phủ nếu làm hại dân.",
+          "Nhân dân cần làm tốt nghĩa vụ công dân và chấp hành đúng pháp luật.",
+          "Cán bộ không cần lắng nghe ý kiến nhân dân vì đã có đường lối sẵn."
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "hint": "Kiểm tra cả hai vế: trách nhiệm công bộc của Đảng/cán bộ và quyền đi đôi nghĩa vụ của Nhân dân.",
+        "shortExplanation": "A, B, D, E đúng; C sai vì dân làm chủ vẫn phải làm tốt nghĩa vụ công dân, F sai vì cán bộ phải lắng nghe và học hỏi dân.",
+        "detailedExplanation": "- **A, B, D, E đúng:** Khớp chính xác yêu cầu hai chiều với Đảng và Quần chúng nhân dân tại Câu 7.\n- **C, F sai:** Phiến diện, trái quan điểm của Hồ Chí Minh.",
+        "explanation": "- **A, B, D, E đúng:** Khớp chính xác yêu cầu hai chiều với Đảng và Quần chúng nhân dân tại Câu 7.\n- **C, F sai:** Phiến diện, trái quan điểm của Hồ Chí Minh."
+      },
+      {
+        "id": "TTHCM-CK2-19",
+        "number": 19,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 4 (Đảng & Nhà nước pháp quyền)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 4",
+          "Nhà nước pháp quyền"
+        ],
+        "title": "Đặc trưng Nhà nước pháp quyền Hồ Chí Minh",
+        "question": "Theo Câu 8 tài liệu ôn tập, những nội dung nào đúng với tư tưởng Hồ Chí Minh về Nhà nước pháp quyền (hợp hiến, hợp pháp và thượng tôn pháp luật)? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Nhà nước hợp pháp được khai sinh qua Tuyên ngôn Độc lập (1945) và trở thành Chính phủ hợp hiến qua Tổng tuyển cử (06/01/1946) và Quốc hội khóa I (02/03/1946).",
+          "Hồ Chí Minh đề cao quản lý xã hội bằng pháp luật: 'Bảy xin Hiến pháp ban hành, Trăm điều phải có thần linh pháp quyền'.",
+          "Trong nhà nước dân chủ, dân chủ và pháp luật tách rời nhau, có dân chủ thì không cần kỷ cương.",
+          "Pháp luật phải công tâm, nghiêm minh, mọi người bình đẳng trước pháp luật — vừa khoan hồng người hối cải, vừa thẳng tay trừng trị kẻ phản nước hại dân.",
+          "Cán bộ các ngành hành pháp, tư pháp phải gương mẫu sống và làm việc theo Hiến pháp, pháp luật.",
+          "Nhân dân không được phép giám sát việc Nhà nước thực thi pháp luật."
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "hint": "Gom các yếu tố hợp hiến – thượng tôn pháp luật – bình đẳng nghiêm minh – cán bộ gương mẫu; loại 2 ý phủ nhận kỷ cương và giám sát.",
+        "shortExplanation": "A, B, D, E đúng; C sai vì dân chủ và pháp luật đi đôi nương tựa nhau, F sai vì Bác luôn khuyến khích dân giám sát Nhà nước.",
+        "detailedExplanation": "- **A, B, D, E đúng:** Đầy đủ hai trụ cột Hợp hiến – Hợp pháp và Thượng tôn pháp luật tại Câu 8.\n- **C, F sai:** Trái bản chất nhà nước pháp quyền dân chủ.",
+        "explanation": "- **A, B, D, E đúng:** Đầy đủ hai trụ cột Hợp hiến – Hợp pháp và Thượng tôn pháp luật tại Câu 8.\n- **C, F sai:** Trái bản chất nhà nước pháp quyền dân chủ."
+      },
+      {
+        "id": "TTHCM-CK2-20",
+        "number": 20,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 5 (Đại đoàn kết dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 5",
+          "Đại đoàn kết"
+        ],
+        "title": "Chủ thể và nguyên tắc tập hợp khối đại đoàn kết toàn dân tộc",
+        "question": "Theo Câu 9 tài liệu ôn thi, những nhận định nào ĐÚNG về lực lượng và chủ thể của khối đại đoàn kết toàn dân tộc? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "'Dân' và 'Nhân dân' vừa chỉ con người Việt Nam cụ thể, vừa chỉ tập hợp đông đảo quần chúng nhân dân — đều là chủ thể của đại đoàn kết.",
+          "Tập hợp mọi người dân không phân biệt dân tộc, tôn giáo, giai cấp, lứa tuổi, giới tính, trong nước hay ngoài nước, miễn phụng sự Tổ quốc và nhân dân.",
+          "Xây dựng đại đoàn kết phải đứng vững trên lập trường giai cấp công nhân, giải quyết hài hòa quan hệ giai cấp – dân tộc.",
+          "Kiều bào ở nước ngoài không nằm trong chủ thể của khối đại đoàn kết toàn dân tộc.",
+          "Lực lượng nền tảng là công nhân, nông dân và trí thức; hạt nhân là đoàn kết thống nhất trong Đảng.",
+          "Chỉ đoàn kết những người cùng tôn giáo và cùng nghề nghiệp."
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "hint": "Kiểm tra tính rộng rãi toàn dân (kể cả kiều bào) kết hợp vững chắc lập trường giai cấp công nhân và hạt nhân Đảng.",
+        "shortExplanation": "A, B, C, E đúng; D và F sai vì thu hẹp chủ thể khối đại đoàn kết.",
+        "detailedExplanation": "- **A, B, C, E đúng:** Khớp trọn vẹn mục Chủ thể và Nền tảng của Câu 9.\n- **D, F sai:** Trái tinh thần đại đoàn kết rộng rãi không phân biệt trong/ngoài nước, tôn giáo, nghề nghiệp.",
+        "explanation": "- **A, B, C, E đúng:** Khớp trọn vẹn mục Chủ thể và Nền tảng của Câu 9.\n- **D, F sai:** Trái tinh thần đại đoàn kết rộng rãi không phân biệt trong/ngoài nước, tôn giáo, nghề nghiệp."
+      },
+      {
+        "id": "TTHCM-CK2-21",
+        "number": 21,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 5 (Đại đoàn kết dân tộc)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 5",
+          "Đại đoàn kết"
+        ],
+        "title": "Ba phương thức xây dựng khối đại đoàn kết dân tộc",
+        "question": "Theo Câu 9, ba phương thức xây dựng khối đại đoàn kết toàn dân tộc gồm những nội dung cốt lõi nào? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Làm tốt công tác vận động quần chúng (Dân vận): tuyên truyền giáo dục, tiếp cận sát tâm tư nguyện vọng và chăm lo lợi ích thiết thực của dân.",
+          "Thành lập các đoàn thể, tổ chức quần chúng đa dạng phù hợp từng giới, lứa tuổi, ngành nghề, tôn giáo (Công đoàn, Hội Nông dân, Đoàn Thanh niên, Hội Phụ nữ...).",
+          "Chỉ cần tuyên truyền chung chung bằng khẩu hiệu, không cần đưa quần chúng vào tổ chức cụ thể.",
+          "Tập hợp và liên kết các đoàn thể, cá nhân yêu nước trong Mặt trận Dân tộc Thống nhất.",
+          "Kết hợp hài hòa lợi ích cá nhân với lợi ích tập thể, lấy lợi ích tối cao của dân tộc làm mẫu số chung.",
+          "Giải tán toàn bộ các tổ chức quần chúng để chỉ giữ lại một cơ quan hành chính."
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "hint": "Đối chiếu đủ 3 bước: Dân vận (chăm lo lợi ích + mẫu số chung dân tộc) → Đoàn thể phù hợp đối tượng → Mặt trận Dân tộc Thống nhất.",
+        "shortExplanation": "A, B, D, E đúng — thể hiện trọn vẹn 3 phương thức xây dựng đại đoàn kết; C và F phủ nhận vai trò tổ chức đoàn thể.",
+        "detailedExplanation": "- **A, B, D, E đúng:** Khớp nguyên văn 3 phương thức tại Câu 9.\n- **C, F sai:** Tài liệu nhấn mạnh không thể dừng ở tuyên truyền chung chung mà phải đưa quần chúng vào các tổ chức cụ thể.",
+        "explanation": "- **A, B, D, E đúng:** Khớp nguyên văn 3 phương thức tại Câu 9.\n- **C, F sai:** Tài liệu nhấn mạnh không thể dừng ở tuyên truyền chung chung mà phải đưa quần chúng vào các tổ chức cụ thể."
+      },
+      {
+        "id": "TTHCM-CK2-22",
+        "number": 22,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Đạo đức"
+        ],
+        "title": "Trung với nước, hiếu với dân & Cần – Kiệm – Liêm – Chính",
+        "question": "Theo Câu 10a và 10b, những nhận định nào sau đây ĐÚNG về đạo đức cách mạng theo tư tưởng Hồ Chí Minh? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "'Trung với nước, hiếu với dân' kế thừa truyền thống 'trung với vua, hiếu với cha mẹ' nhưng vượt qua hạn chế phong kiến bằng nội dung cách mạng mới rộng lớn.",
+          "'Cần' không chỉ là siêng năng mà còn là lao động có kế hoạch, sáng tạo, năng suất cao và tự lực cánh sinh.",
+          "'Kiệm' là tiết kiệm sức lao động, thì giờ, tiền của của dân, của nước và của bản thân; Cần với Kiệm đi đôi như hai chân con người.",
+          "'Cần, kiệm, liêm, chính' chỉ áp dụng cho cán bộ cấp cao, người dân thường không cần thực hiện.",
+          "'Cần, kiệm, liêm, chính' được ví như bốn mùa của trời, bốn phương của đất — ai cũng phải làm, nhưng cán bộ đảng viên phải làm kiểu mẫu trước.",
+          "'Kiệm' đồng nghĩa với bủn xỉn, không dám chi cho việc ích nước lợi dân."
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "hint": "Kiểm tra sự đổi mới khái niệm trung–hiếu, nội hàm sáng tạo của Cần–Kiệm và đối tượng thực hành 4 đức tính.",
+        "shortExplanation": "A, B, C, E đúng; D sai vì mọi người đều phải thực hiện (cán bộ làm gương trước), F sai vì Kiệm là chống lãng phí phô trương chứ không phải bủn xỉn.",
+        "detailedExplanation": "- **A, B, C, E đúng:** Khớp nguyên văn Câu 10a & 10b.\n- **D, F sai:** Sai đối tượng thực hành và sai bản chất chữ Kiệm.",
+        "explanation": "- **A, B, C, E đúng:** Khớp nguyên văn Câu 10a & 10b.\n- **D, F sai:** Sai đối tượng thực hành và sai bản chất chữ Kiệm."
+      },
+      {
+        "id": "TTHCM-CK2-23",
+        "number": 23,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Đạo đức"
+        ],
+        "title": "Thương yêu con người & Tinh thần quốc tế trong sáng",
+        "question": "Theo Câu 10c và 10d, những nhận định nào ĐÚNG về phẩm chất 'Thương yêu con người' và 'Tinh thần quốc tế trong sáng'? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Tình thương yêu con người trước hết dành cho những người cùng khổ, lao động bị áp bức không phân biệt màu da, dân tộc.",
+          "Tình thương yêu con người đòi hỏi phải chặt chẽ, nghiêm khắc với mình và rộng rãi, độ lượng với người khác.",
+          "Hồ Chí Minh bao dung cả với người lầm đường biết hối cải và kẻ thù đã bị thương, bị bắt hoặc quy hàng để đánh thức phần tốt đẹp trong họ.",
+          "Tinh thần quốc tế trong sáng đối lập với tinh thần độc lập, tự chủ, tự lực, tự cường của dân tộc.",
+          "Tinh thần quốc tế trong sáng đòi hỏi đoàn kết với vô sản và nhân dân tiến bộ toàn cầu, chống chia rẽ, hằn thù, phân biệt chủng tộc và dân tộc hẹp hòi.",
+          "Tình thương yêu con người chỉ thể hiện bằng lời nói cảm thông, không cần hành động thiết thực."
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "hint": "Lưu ý sự thống nhất giữa độc lập tự cường với đoàn kết quốc tế, và yêu cầu hành động thiết thực của tình thương.",
+        "shortExplanation": "A, B, C, E đúng; D sai vì Bác kết hợp chặt chẽ độc lập tự cường với đoàn kết quốc tế, F sai vì phải thể hiện bằng hành động thiết thực.",
+        "detailedExplanation": "- **A, B, C, E đúng:** Khớp đầy đủ Câu 10c & 10d tài liệu ôn tập.\n- **D, F sai:** Trái trực tiếp quan điểm của Hồ Chí Minh.",
+        "explanation": "- **A, B, C, E đúng:** Khớp đầy đủ Câu 10c & 10d tài liệu ôn tập.\n- **D, F sai:** Trái trực tiếp quan điểm của Hồ Chí Minh."
+      },
+      {
+        "id": "TTHCM-CK2-24",
+        "number": 24,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Văn hóa"
+        ],
+        "title": "Bốn cách tiếp cận văn hóa của Hồ Chí Minh",
+        "question": "Theo Câu 11a tài liệu ôn thi, Hồ Chí Minh đã tiếp cận khái niệm 'văn hóa' theo những góc độ nào sau đây? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Chỉ thu hẹp văn hóa vào hoạt động ca múa nhạc giải trí.",
+          "Theo nghĩa rộng nhất: tổng hợp mọi phương thức sinh hoạt cùng sáng tạo vật chất và tinh thần của loài người nhằm đáp ứng lẽ sinh tồn.",
+          "Theo nghĩa hẹp: đời sống tinh thần của xã hội, thuộc kiến trúc thượng tầng.",
+          "Theo nghĩa hẹp hơn: bàn về trường học, số người đi học, xóa nạn mù chữ, biết đọc biết viết.",
+          "Đồng nhất hoàn toàn văn hóa với tôn giáo cổ truyền.",
+          "Theo 'phương thức sử dụng công cụ sinh hoạt'."
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "hint": "Nhớ đúng 4 cách tiếp cận văn hóa (nghĩa rộng – nghĩa hẹp – nghĩa hẹp hơn xóa mù chữ – phương thức sử dụng công cụ sinh hoạt).",
+        "shortExplanation": "B, C, D, F đúng — là trọn bộ 4 cách tiếp cận văn hóa của Hồ Chí Minh nêu tại Câu 11a.",
+        "detailedExplanation": "- **B, C, D, F đúng:** Trích chuẩn 4 cách tiếp cận văn hóa tại Câu 11a.\n- **A, E sai:** Thu hẹp sai khái niệm văn hóa.",
+        "explanation": "- **B, C, D, F đúng:** Trích chuẩn 4 cách tiếp cận văn hóa tại Câu 11a.\n- **A, E sai:** Thu hẹp sai khái niệm văn hóa."
+      },
+      {
+        "id": "TTHCM-CK2-25",
+        "number": 25,
+        "part": 2,
+        "category": "Ôn CK 2026.1 — Chương 6 (Đạo đức & Văn hóa)",
+        "tags": [
+          "CK 2026.1",
+          "Chương 6",
+          "Văn hóa"
+        ],
+        "title": "Quan hệ văn hóa với chính trị, kinh tế, xã hội và hội nhập",
+        "question": "Theo Câu 11b, những nhận định nào ĐÚNG về quan hệ giữa văn hóa với các lĩnh vực khác và tiếp thu văn hóa nhân loại? (Chọn các nhận định đúng)",
+        "type": "multiple",
+        "options": [
+          "Chính trị, kinh tế, văn hóa, xã hội là 4 vấn đề quan trọng ngang nhau và tác động qua lại lẫn nhau.",
+          "Trong chế độ nô lệ thực dân, văn học nghệ thuật dân tộc vẫn có thể tự do phát triển trọn vẹn không cần giải phóng chính trị.",
+          "Giải phóng chính trị, giải phóng xã hội mở đường giải phóng văn hóa ('xã hội thế nào văn hóa thế ấy').",
+          "Cơ sở hạ tầng kinh tế có kiến thiết thì văn hóa mới đủ điều kiện phát triển, đồng thời văn hóa tác động tích cực trở lại kinh tế.",
+          "Văn hóa hoàn toàn bị động, không thể tác động trở lại kinh tế hay chính trị.",
+          "Mục đích tiếp thu văn hóa nhân loại là làm giàu văn hóa Việt Nam theo tiêu chí toàn diện Đông–Tây–kim–cổ, lấy văn hóa dân tộc làm gốc."
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "hint": "Kiểm tra 4 mối quan hệ lớn ở Câu 11b: Chính trị, Kinh tế, Xã hội và Bản sắc dân tộc – Tinh hoa nhân loại.",
+        "shortExplanation": "A, C, D, F đúng; B sai vì trong chế độ nô lệ văn nghệ bị nô lệ tồi tàn, E sai vì văn hóa có tính năng động tác động trở lại.",
+        "detailedExplanation": "- **A, C, D, F đúng:** Khớp trọn vẹn 4 luận điểm của Câu 11b.\n- **B, E sai:** Trái trực tiếp phân tích của Hồ Chí Minh.",
+        "explanation": "- **A, C, D, F đúng:** Khớp trọn vẹn 4 luận điểm của Câu 11b.\n- **B, E sai:** Trái trực tiếp phân tích của Hồ Chí Minh."
+      }
+    ]
+  }
+]

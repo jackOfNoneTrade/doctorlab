@@ -47,8 +47,10 @@ CẤU TRÚC JSON MẪU:
 
 export const SAMPLE_DECK: Deck = {
   id: 'sample_tthcm_quiz1',
+  subjectId: 'tthcm',
   title: 'Quiz Online 1 – Tư tưởng Hồ Chí Minh',
   subject: 'Tư tưởng Hồ Chí Minh',
+  tags: ['TTHCM', 'Chương 1-2', 'Trắc nghiệm'],
   description: 'Phạm vi: Chương 1 & Chương 2 · Giảng viên: TS. Hà Thị Dáng Hương (31 câu chuẩn theo đề gốc)',
   createdAt: 1732800000000,
   bestScore: null,
